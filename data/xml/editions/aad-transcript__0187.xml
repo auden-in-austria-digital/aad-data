@@ -30,9 +30,9 @@
         <edition>
           <title level="a">Typed Letter Signed Elizabeth Mayer to W. H. Auden 1964-05-07</title>
           <interpGrp>
-            <interp>
+            <interp xml:id="ana_166">
               <desc/>
-              <respons resp="#ahechtl #smayer #tfruehwirth" locus="value"/>
+              <respons resp="#smayer #tfruehwirth" locus="value"/>
               <certainty locus="value"/>
             </interp>
           </interpGrp>
@@ -88,11 +88,11 @@
                   </supportDesc>
                 </objectDesc>
                 <handDesc>
-                  <handNote xml:id="hand_blue_mayer" scribeRef="#amp_person_xx" medium="ink-blue">Handwriting in blue ink by Elizabeth Mayer</handNote>
+                  <handNote xml:id="hand_blue_mayer" scribeRef="#amp_person_157" medium="ink-blue">Handwriting in blue ink by Elizabeth Mayer</handNote>
                   <handNote xml:id="hand_blue_unident_0187" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
                 </handDesc>
                 <typeDesc>
-                  <typeNote xml:id="type_black_mayer" scribeRef="#amp_person_xx" medium="type">Typewriting in black ink by Elizabeth Mayer</typeNote>
+                  <typeNote xml:id="type_black_mayer" scribeRef="#amp_person_157" medium="type">Typewriting in black ink by Elizabeth Mayer</typeNote>
                 </typeDesc>
               </physDesc>
               <history>
@@ -171,7 +171,7 @@
                   <lb/>come back?<space quantity="2" unit="char"/>or are you going to take up the life of<space quantity="2" unit="char"/>an
                   <lb/>eremite? ( I like it better than <subst><del rend="overtyped" hand="#type_black_mayer"><unclear>b</unclear></del><add place="superimposed" hand="#type_black_mayer">h</add></subst>ermit )<space quantity="2" unit="char"/>Your <rs type="lit_work" ref="#lit_work_id_577">haiku poem
                   <lb/>from Iceland</rs> is wonderful and very amusing ,with underto<subst><del rend="overtyped" hand="#type_black_mayer">m</del><add place="superimposed" hand="#type_black_mayer">n</add></subst>es.
-                  <lb/>It must have been in many ways a strange <rs type="event" ref="#amp_event_id_530">experience</rs>. I was
+                  <lb/>It must have been in many ways a <rs ana="#ana_166">strange <rs type="event" ref="#amp_event_id_530">experience</rs></rs>. I was
                   <lb/>glad you had a dog-friend.<space quantity="2" unit="char"/>And what shall I tell you about
                   <lb/>my <rs type="lit_work" ref="#lit_work_id_578">birthday poem</rs>. I <hi rend="underline" hand="#hand_blue_mayer">love</hi> it, and have deciphered most of 
                   <lb/>the allusions. Isabelle explained the gases to me,which
@@ -228,7 +228,7 @@
               <postscript>
                 <ab>
                   <lb/><space quantity="2" unit="char"/>P.S. I shall certainly get the Krauss translations.
-                  <lb/><space quantity="2" unit="char"/>The 'Merkur" brou<del hand="#hand_blue_mayer" rend="overstrike">b</del>ght one of your Shaksp.<subst><del rend="overwritten" hand="#hand_blue_mayer"><gap unit="char" quantity="1"></gap></del><add place="superimposed" hand="#hand_blue_mayer">E</add></subst>ssays, not too
+                  <lb/><space quantity="2" unit="char"/>The <rs type="org" ref="#amp_organization_524">'Merkur"</rs> brou<del hand="#hand_blue_mayer" rend="overstrike">b</del>ght one of your <rs type="lit_work" ref="#lit_work_id_579">Shaksp.<subst><del rend="overwritten" hand="#hand_blue_mayer"><gap unit="char" quantity="1"></gap></del><add place="superimposed" hand="#hand_blue_mayer">E</add></subst>ssays</rs>, not too
                   <lb/><space quantity="2" unit="char"/>bad, but not Auden's<space quantity="2" unit="char"/>style.
                 </ab>
               </postscript>
