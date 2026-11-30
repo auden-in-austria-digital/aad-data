@@ -30,9 +30,9 @@
         <edition>
           <title level="a">Typed Letter Signed Erich Mikesch to W. H. Auden 1969-02-17</title>
           <interpGrp>
-            <interp>
+            <interp xml:id="ana_167">
               <desc/>
-              <respons resp="#ahechtl #smayer #tfruehwirth" locus="value"/>
+              <respons resp="#smayer #tfruehwirth" locus="value"/>
               <certainty locus="value"/>
             </interp>
           </interpGrp>
@@ -155,7 +155,7 @@
                 <lb/>RECHTSANWALT
                 <lb/><persName><rs type="person" ref="#amp_person_235">Dr. ERICH MIKESCH</rs></persName>
                 <lb/>Verteidiger in Strafsachen
-                <lb/><placeName><address><rs type="place" ref="#amp_place_id_xx">1030 Wien III, Landstr. Hauptstr. 14</rs></address></placeName>
+                <lb/><placeName><address><rs type="place" ref="#amp_place_id_813">1030 Wien III, Landstr. Hauptstr. 14</rs></address></placeName>
                 <lb/>Tel. 73 14 25
                 <lb/>Postscheckkonto 140.177
               </seg>
@@ -171,7 +171,7 @@
                 </persName>
                 <placeName>
                   <address>
-                    <lb/><rs type="place" ref="#amp_place_id_2">77 St.Mark's Place
+                    <lb/><rs type="place" ref="#amp_place_id_29">77 St.Mark's Place
                     <lb/>New York City
                     <lb/><hi rend="underline" hand="#type_black_mikesch">New York 1ooo3</hi></rs>
                   </address>
@@ -182,13 +182,13 @@
               </salute>
             </opener>
             <p>
-              <lb/>Ich habe nunmehr am 15. Februar 1969 die Abrechnung des
-              <lb/>Volkswagen-Versicherungsdienstes G.m.b.H. erhalten und
+              <lb/>Ich habe nunmehr am 15. Februar 1969 die <rs ana="#ana_167">Abrechnung des
+              <lb/>Volkswagen-Versicherungsdienstes G.m.b.H.</rs> erhalten und
               <lb/>erlaube mir Ihnen diese zur gefl. Kenntnisnahme anliegend
               <lb/>zu überreichen.
             </p>
             <p>
-              <lb/>Sollten Sie, sehr geehrter Herr Professor, mit dieser
+              <lb/>Sollten Sie, sehr geehrter <rs type="person" ref="#amp_person_1">Herr Professor</rs>, mit dieser
               <lb/>Erledigung einverstanden sein ersuche ich Sie, anliegende
               <lb/>Entschädigungsquittung auszufüllen, zu unterfertigen und
               <lb/>mir wieder einzusenden.
@@ -198,7 +198,7 @@
                 <lb/><space quantity="5" unit="char"/>Mit dem Ausdrucke vorzüglicher Hochachtung
               </salute>
               <signed hand="#hand_black_mikesch">
-                <lb/><rs type="person" ref="#amp_person_xx"><unclear>Mikesch</unclear></rs>
+                <lb/><rs type="person" ref="#amp_person_235"><unclear>Mikesch</unclear></rs>
               </signed>
             </closer>
             <postscript>
