@@ -165,15 +165,15 @@
                   <lb/><space quantity="1" unit="char"/>I had been worrying about you, what with all your work
                   <lb/><space quantity="1" unit="char"/>in the last months, and certainly all kind of cares -<add hand="#hand_blue_mayer" place="inline">,</add> and
                   <lb/><space quantity="1" unit="char"/>to know that you are back<space quantity="2" unit="char"/>in your <rs type="place" ref="#amp_place_id_2">'nest'</rs><space quantity="2" unit="char"/>was quite a
-                  <lb/><space quantity="1" unit="char"/>relief!<space quantity="2" unit="char"/>I do hope you have fine <foreign xml:lang="de">Pfingstwetter</foreign> and found
+                  <lb/><space quantity="1" unit="char"/>relief!<space quantity="2" unit="char"/>I do hope you have fine <foreign xml:lang="de">Pfi<del rend="metamark" hand="#hand_blue_mayer"><space quantity="1" unit="char"/></del>ngstwetter</foreign> and found
                   <lb/>everything in good order and enjoy the countryside and
                   <lb/>peace. Do you have anyone to look after you?<space quantity="2" unit="char"/>Does <rs type="person" ref="#amp_person_4">Chester</rs>
                   <lb/>come back?<space quantity="2" unit="char"/>or are you going to take up the life of<space quantity="2" unit="char"/>an
-                  <lb/>eremite? ( I like it better than <subst><del rend="overtyped" hand="#type_black_mayer"><unclear>b</unclear></del><add place="superimposed" hand="#type_black_mayer">h</add></subst>ermit )<space quantity="2" unit="char"/>Your haiku poem
-                  <lb/>from Iceland is wonderful and very amusing ,with underto<subst><del rend="overtyped" hand="#type_black_mayer">m</del><add place="superimposed" hand="#type_black_mayer">n</add></subst>es.
-                  <lb/>It must have been in many ways a strange experience. I was
+                  <lb/>eremite? ( I like it better than <subst><del rend="overtyped" hand="#type_black_mayer"><unclear>b</unclear></del><add place="superimposed" hand="#type_black_mayer">h</add></subst>ermit )<space quantity="2" unit="char"/>Your <rs type="lit_work" ref="#lit_work_id_577">haiku poem
+                  <lb/>from Iceland</rs> is wonderful and very amusing ,with underto<subst><del rend="overtyped" hand="#type_black_mayer">m</del><add place="superimposed" hand="#type_black_mayer">n</add></subst>es.
+                  <lb/>It must have been in many ways a strange <rs type="event" ref="#amp_event_id_530">experience</rs>. I was
                   <lb/>glad you had a dog-friend.<space quantity="2" unit="char"/>And what shall I tell you about
-                  <lb/>my birthday poem. I <hi rend="underline" hand="#hand_blue_mayer">love</hi> it, and have deciphered most of 
+                  <lb/>my <rs type="lit_work" ref="#lit_work_id_578">birthday poem</rs>. I <hi rend="underline" hand="#hand_blue_mayer">love</hi> it, and have deciphered most of 
                   <lb/>the allusions. Isabelle explained the gases to me,which
                   <lb/><space quantity="1" unit="char"/>I had not quite got. And I have to confess that I did not
                   <lb/>know that the Scherzo has ever been called the governess-
