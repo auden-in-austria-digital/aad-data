@@ -1,0 +1,241 @@
+<?xml version='1.0' encoding='utf-8'?>
+<?xml-model href="../aad-validation.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:id="aad-transcript__0190" xml:base="https://id.acdh.oeaw.ac.at/auden-in-austria-digital">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="s">Auden in Austria Digital (AAD)</title>
+        <title level="a">Typed Letter Signed Erich Mikesch to W. H. Auden 1969-08-22</title>
+        <author ref="https://d-nb.info">Mikesch, Erich</author>
+        <editor>
+          <name ref="https://orcid.org/0000-0002-3997-5193" xml:id="tfruehwirth">Fruehwirth, Timo</name>
+          <name ref="https://orcid.org/0000-0002-2915-5888" xml:id="smayer">Mayer, Sandra</name>
+          <name ref="https://orcid.org/0000-0001-6104-7484">Hechtl, Angelika</name>
+        </editor>
+        <funder>
+          <name ref="https://d-nb.info/gnd/2054142-9">Austrian Science Fund (FWF)</name>
+          <address>
+            <street>Georg-Coch-Platz 2</street>
+            <postCode>1010</postCode>
+            <settlement>Vienna</settlement>
+            <country key="AT">Austria</country>
+          </address>
+          <idno type="DOI">10.55776/P37139</idno>
+        </funder>
+      </titleStmt>
+      <editionStmt>
+        <edition>
+          <title level="a">Typed Letter Signed Erich Mikesch to W. H. Auden 1969-08-22</title>
+          <interpGrp>
+            <interp>
+              <desc/>
+              <respons resp="#ahechtl #smayer #tfruehwirth" locus="value"/>
+              <certainty locus="value"/>
+            </interp>
+          </interpGrp>
+        </edition>
+        <respStmt>
+          <resp>Data model, transcription, TEI/XML markup, commentary</resp>
+          <name sameAs="#tfruehwirth"/>
+          <name sameAs="#smayer"/>
+          <name sameAs="#ahechtl"/>
+        </respStmt>
+        <respStmt>
+          <resp>ODD/RNG TEI/XML schema</resp>
+          <name ref="https://orcid.org/0000-0002-9575-9372" xml:id="pandorfer">Andorfer, Peter</name>
+          <name ref="https://orcid.org/0000-0002-0636-4476" xml:id="delsner">Elsner, Daniel</name>
+          <name ref="https://orcid.org/0000-0001-6104-7484" xml:id="ahechtl">Hechtl, Angelika</name>
+        </respStmt>
+      </editionStmt>
+      <publicationStmt>
+        <publisher ref="https://d-nb.info/gnd/1123037736">Austrian Centre for Digital Humanities (ACDH)</publisher>
+        <pubPlace ref="https://d-nb.info/gnd/4066009-6">Vienna</pubPlace>
+        <date when-iso="2027">2027</date>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+        </availability>
+        <idno type="Handle"/>
+      </publicationStmt>
+      <seriesStmt>
+        <title level="s">Auden in Austria Digital (AAD)</title>
+      </seriesStmt>
+      <sourceDesc>
+        <listWit>
+          <witness n="1">
+            <msDesc>
+              <msIdentifier>
+                <institution ref="https://d-nb.info/gnd/108876889X">Office of the State Government of Lower Austria</institution>
+                <repository ref="https://d-nb.info/gnd/1059828367">Archives of Contemporary Arts</repository>
+                <collection>Documentation Center for Literature in Lower Austria</collection>
+                <idno>LS-Aud 2.52</idno>
+              </msIdentifier>
+              <physDesc>
+                <objectDesc>
+                  <supportDesc>
+                    <support>
+                      <watermark facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00568/ https://iiif.acdh.oeaw.ac.at/aad/aad_00569/">Leykam Hartpost 1935</watermark>
+                      <dimensions unit="mm" facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00568/">
+                        <width>208</width>
+                        <height>297</height>
+                      </dimensions>
+                      <dimensions unit="mm" facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00569/">
+                        <width>208</width>
+                        <height>297</height>
+                      </dimensions>
+                    </support>
+                  </supportDesc>
+                </objectDesc>
+                <handDesc>
+                  <handNote xml:id="hand_blue_mikesch" scribeRef="#amp_person_235" medium="ink-black">Handwriting in blue ink by Erich Mikesch</handNote>
+                  <handNote xml:id="hand_blue_unident_0190" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
+                </handDesc>
+                <typeDesc>
+                  <typeNote xml:id="type_black_mikesch" scribeRef="#amp_person_235" medium="type">Typewriting in black ink authored by Erich Mikesch</typeNote>
+                  <typeNote xml:id="print_black_mikesch" scribeRef="#amp_person_235" medium="print-black">Preprinted writing in black authored by Erich Mikesch</typeNote>
+                </typeDesc>
+              </physDesc>
+              <history>
+                <origin>
+                  <origDate notBefore-iso="1969-08-22T00:00:00+01:00" notAfter-iso="1969-08-22T23:59:59+01:00"/>
+                  <origPlace ref="https://d-nb.info/gnd/4066009-6">Vienna</origPlace>
+                </origin>
+              </history>
+            </msDesc>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <xenoData>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    </xenoData>
+    <encodingDesc>
+      <listPrefixDef>
+        <prefixDef ident="acdh" matchPattern="(.+)" replacementPattern="https://id.acdh.oeaw.ac.at/auden-in-austria-digital/$1"/>
+      </listPrefixDef>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de"/>
+      </langUsage>
+      <correspDesc>
+        <correspAction type="sent">
+          <date notBefore-iso="1969-08-22T00:00:00+01:00"/>
+        </correspAction>
+        <correspAction type="received">
+          <persName ref="#amp_person_1">Auden, W. H.</persName>
+          <placeName><rs type="place" ref="#amp_place_id_5">Kirchstetten</rs></placeName>
+        </correspAction>
+      </correspDesc>
+    </profileDesc>
+    <revisionDesc status="draft">
+      <change who="#smayer" when-iso="2026-12-01">TEI/XML template populated with csv2xml.py</change>
+      <change who="#smayer" when-iso="2026-12-01">physDesc and profileDesc populated</change>
+      <change who="#smayer" when-iso="2026-12-01">Text transcribed; hands, languages, correspondence container structure, and entities marked up</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="3770" lry="5168">
+      <graphic url="https://iiif.acdh.oeaw.ac.at/aad/aad_00568/"/>
+    </surface>
+    <surface ulx="0" uly="0" lrx="3768" lry="5170">
+      <graphic url="https://iiif.acdh.oeaw.ac.at/aad/aad_00569/"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="transcription" xml:id="transcription_aad_0190" xml:lang="de">
+          <div type="letter">
+        <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00568/" ed="1r" type="sheet"/>
+            <div type="letter_message" hand="#type_black_mikesch">
+              <opener>
+                <seg hand="#print_black_mikesch">
+                  <lb/>RECHTSANWALT
+                  <lb/><persName><rs type="person" ref="#amp_person_235">Dr. ERICH MIKESCH</rs></persName>
+                  <lb/>Verteidiger in Strafsachen
+                  <lb/><placeName><address><rs type="place" ref="#amp_place_id_813">1030 Wien III, Landstr. Hauptstr. 14</rs></address></placeName>
+                  <lb/>Tel. 73 14 25
+                </seg>
+                <dateline>  
+                  <date>
+                    <lb/><space unit="char" quantity="31"/><rs type="place" ref="#amp_place_id_1">Wien</rs>, am 22.August 1969
+                  </date>
+                </dateline>
+                <seg>
+                  <lb/>Herrn
+                  <persName>
+                    <lb/><rs type="person" ref="#amp_person_1">Prof.Wystan Hugh Auden</rs>
+                  </persName>
+                  <placeName>
+                    <address>
+                        <lb/><rs type="place" ref="#amp_place_id_2">Hinterholz 6
+                        <lb/><hi rend="underline" hand="#type_black_mikesch">3062 KIRCHSTETTEN</hi>
+                        <lb/>Westbahn</rs>
+                    </address>
+                  </placeName>
+                </seg>
+                <salute>
+                  <lb/>Sehr geehrter <rs type="person" ref="#amp_person_1">Herr Professor</rs> !
+                </salute>
+              </opener>
+              <p>
+                <lb/>Bezüglich der Versicherung muß ich noch um etwas
+                <lb/>Geduld bitten, weil die Versicherung noch nicht im
+                <lb/>Besitz einer Urteilsausfertigung ist. Es wird dies aber
+                <lb/>in den nächsten Tagen geklärt sein und werde ich dann
+                <lb/>in der Lage sein Ihnen zu berichten.
+              </p>
+              <p>
+                <lb/>Bezüglich der Fahrnisse verweise ich auf mein
+                <lb/>Schreiben an Herrn Kongos.
+              </p>
+              <p>
+                <lb/>Die Eltern des verstorbenen Jean Boras haben
+                <lb/>nämlich nur dann Anspruch auf eine finanzielle Ent-
+                <lb/>schädigung, wenn sie in unverschuldeter Not lebten
+                <lb/>und von ihrem Sohn auf  Grund einer gesetzlichen Unter-
+                <lb/>haltspflicht unterstützt wurden. Die gesetzliche
+                <lb/>Unterhaltspflicht den Eltern gegenüber wäre bei Jean
+                <lb/>Boras zweifellos gegeben.
+              </p>
+              <p>
+                <lb/>Wenn aber die Eltern in Griechenland eine Rente
+                <lb/>bezogen haben oder sonst wie ein Einkommen hatten,
+                <lb/>das ihnen den Unterhalt sicherte, werden wir von der
+                <lb/>Versicherung nichts erhalten. Selbst dann nicht, wenn
+                <lb/>ihnen ihr Sohn monatlich die größten Beträge nachweis-
+                <lb/>bar zugewendet hat.
+              </p>
+              <p>
+                <lb/>Ich hoffe, daß ich diese Fragen alle in nächster 
+                <lb/>Zeit klären und die Angelegenheit zu einem befriedigen-
+                <lb/>dem Ende führen kann.
+              </p>
+              <closer>
+                <salute>
+                  <lb/><space quantity="5" unit="char"/>Mit dem Ausdruck vorzüglicher 
+                  <lb/>Hochachtung und ergebenen Grüßen
+                </salute>
+                <signed hand="#hand_black_mikesch">
+                  <lb/><rs type="person" ref="#amp_person_235"><rs ana="#ana_168"><unclear>Mikesch</unclear></rs></rs>
+                </signed>
+              </closer>
+              <postscript>
+                <p>
+                  <lb/>1 Beilage
+                </p>
+              </postscript>
+            </div>
+        <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00569/" ed="1v" type="sheet"/>
+            <div>
+              <ab hand="#hand_blue_unident_0190">
+                <lb/>21
+              </ab>
+            </div>
+          </div>
+      </div>
+    </body>
+  </text>
+</TEI>
