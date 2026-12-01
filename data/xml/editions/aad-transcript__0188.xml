@@ -35,6 +35,11 @@
               <respons resp="#smayer #tfruehwirth" locus="value"/>
               <certainty locus="value"/>
             </interp>
+            <interp xml:id="ana_168">
+              <desc/>
+              <respons resp="#smayer #tfruehwirth" locus="value"/>
+              <certainty locus="value"/>
+            </interp>
           </interpGrp>
         </edition>
         <respStmt>
@@ -198,7 +203,7 @@
                 <lb/><space quantity="5" unit="char"/>Mit dem Ausdrucke vorzüglicher Hochachtung
               </salute>
               <signed hand="#hand_black_mikesch">
-                <lb/><rs type="person" ref="#amp_person_235"><unclear>Mikesch</unclear></rs>
+                <lb/><rs type="person" ref="#amp_person_235"><rs ana="#ana_168"><unclear>Mikesch</unclear></rs></rs>
               </signed>
             </closer>
             <postscript>
