@@ -183,6 +183,7 @@ doc
 0187                 Mayer, Elizabeth                                                                                                                  Typed Letter Signed Elizabeth Mayer to W. H. Auden 1964-05-07                  New York City
 0188                   Mikesch, Erich                                                                                                                    Typed Letter Signed Erich Mikesch to W. H. Auden 1969-02-17                         Vienna
 0189                   Mikesch, Erich                                                                                                                    Typed Letter Signed Erich Mikesch to W. H. Auden 1969-04-16                         Vienna
+0190                   Mikesch, Erich                                                                                                                    Typed Letter Signed Erich Mikesch to W. H. Auden 1969-08-22                         Vienna
 0146                     Auden, W. H.                                                                                                                      Typed Letter Signed W. H. Auden to Felix Braun 1958-11-03                  New York City
 0144                             N.N.                                                                                                                      Photograph N.N. House Hinterholz 6 1958-01-07--1973-09-28                   Kirchstetten
 0145                     Auden, W. H.                                                                                                                                 Telegram W. H. Auden to Herta Staub 1963-07-24                   Kirchstetten
@@ -230,30 +231,30 @@ dtype: int64
 ### `df.info()`
 ```
 <class 'pandas.DataFrame'>
-RangeIndex: 532 entries, 0 to 531
+RangeIndex: 534 entries, 0 to 533
 Data columns (total 19 columns):
  #   Column          Non-Null Count  Dtype
 ---  ------          --------------  -----
- 0   img             532 non-null    int64
- 1   lrx             532 non-null    int64
- 2   lry             532 non-null    int64
- 3   width           532 non-null    int64
- 4   height          532 non-null    int64
- 5   type            532 non-null    str  
- 6   ed              532 non-null    str  
- 7   doc             532 non-null    str  
- 8   title           532 non-null    str  
- 9   author          532 non-null    str  
- 10  author-uri      532 non-null    str  
- 11  notBefore-iso   532 non-null    str  
- 12  notAfter-iso    532 non-null    str  
- 13  place           532 non-null    str  
- 14  place-uri       532 non-null    str  
- 15  repository      532 non-null    str  
- 16  repository-uri  532 non-null    str  
- 17  collection      532 non-null    str  
- 18  idno            532 non-null    str  
+ 0   img             534 non-null    int64
+ 1   lrx             534 non-null    int64
+ 2   lry             534 non-null    int64
+ 3   width           534 non-null    int64
+ 4   height          534 non-null    int64
+ 5   type            534 non-null    str  
+ 6   ed              534 non-null    str  
+ 7   doc             534 non-null    str  
+ 8   title           534 non-null    str  
+ 9   author          534 non-null    str  
+ 10  author-uri      534 non-null    str  
+ 11  notBefore-iso   534 non-null    str  
+ 12  notAfter-iso    534 non-null    str  
+ 13  place           534 non-null    str  
+ 14  place-uri       534 non-null    str  
+ 15  repository      534 non-null    str  
+ 16  repository-uri  534 non-null    str  
+ 17  collection      534 non-null    str  
+ 18  idno            534 non-null    str  
 dtypes: int64(5), str(14)
-memory usage: 79.1 KB
+memory usage: 79.4 KB
 
 ```
