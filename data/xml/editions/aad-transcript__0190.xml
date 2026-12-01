@@ -160,7 +160,7 @@
                 </seg>
                 <dateline>  
                   <date>
-                    <lb/><space unit="char" quantity="31"/><rs type="place" ref="#amp_place_id_1">Wien</rs>, am 22.August 1969
+                    <lb/><space unit="char" quantity="33"/><rs type="place" ref="#amp_place_id_1">Wien</rs>, am 22.August 1969
                   </date>
                 </dateline>
                 <seg>
@@ -177,31 +177,31 @@
                   </placeName>
                 </seg>
                 <salute>
-                  <lb/>Sehr geehrter <rs type="person" ref="#amp_person_1">Herr Professor</rs> !
+                  <lb/><space unit="char" quantity="10"/>Sehr geehrter <rs type="person" ref="#amp_person_1">Herr Professor</rs> !
                 </salute>
               </opener>
               <p>
-                <lb/>Bezüglich der Versicherung muß ich noch um etwas
+                <lb/><space unit="char" quantity="5"/>Bezüglich der Versicherung muß ich noch um etwas
                 <lb/>Geduld bitten, weil die Versicherung noch nicht im
                 <lb/>Besitz einer Urteilsausfertigung ist. Es wird dies aber
                 <lb/>in den nächsten Tagen geklärt sein und werde ich dann
                 <lb/>in der Lage sein Ihnen zu berichten.
               </p>
               <p>
-                <lb/>Bezüglich der Fahrnisse verweise ich auf mein
+                <lb/><space unit="char" quantity="5"/>Bezüglich der Fahrnisse verweise ich auf mein
                 <lb/>Schreiben an Herrn Kongos.
               </p>
               <p>
-                <lb/>Die Eltern des verstorbenen Jean Boras haben
+                <lb/><space unit="char" quantity="5"/>Die Eltern des verstorbenen Jean Boras haben
                 <lb/>nämlich nur dann Anspruch auf eine finanzielle Ent-
-                <lb/>schädigung, wenn sie in unverschuldeter Not lebten
-                <lb/>und von ihrem Sohn auf  Grund einer gesetzlichen Unter-
+                <lb/>schädigung, wenn sie in <hi rend="underline" hand="#type_black_mikesch">unverschuldeter Not lebten</hi>
+                <lb/>und von ihrem Sohn auf Grund einer gesetzlichen Unter-
                 <lb/>haltspflicht unterstützt wurden. Die gesetzliche
                 <lb/>Unterhaltspflicht den Eltern gegenüber wäre bei Jean
                 <lb/>Boras zweifellos gegeben.
               </p>
               <p>
-                <lb/>Wenn aber die Eltern in Griechenland eine Rente
+                <lb/><space unit="char" quantity="5"/>Wenn aber die Eltern in Griechenland eine Rente
                 <lb/>bezogen haben oder sonst wie ein Einkommen hatten,
                 <lb/>das ihnen den Unterhalt sicherte, werden wir von der
                 <lb/>Versicherung nichts erhalten. Selbst dann nicht, wenn
@@ -209,17 +209,17 @@
                 <lb/>bar zugewendet hat.
               </p>
               <p>
-                <lb/>Ich hoffe, daß ich diese Fragen alle in nächster 
+                <lb/><space unit="char" quantity="5"/>Ich hoffe, daß ich diese Fragen alle in nächster 
                 <lb/>Zeit klären und die Angelegenheit zu einem befriedigen-
                 <lb/>dem Ende führen kann.
               </p>
               <closer>
                 <salute>
-                  <lb/><space quantity="5" unit="char"/>Mit dem Ausdruck vorzüglicher 
-                  <lb/>Hochachtung und ergebenen Grüßen
+                  <lb/><space quantity="21" unit="char"/>Mit dem Ausdruck vorzüglicher 
+                  <lb/><space quantity="21" unit="char"/>Hochachtung und ergebenen Grüßen
                 </salute>
                 <signed hand="#hand_black_mikesch">
-                  <lb/><rs type="person" ref="#amp_person_235"><rs ana="#ana_168"><unclear>Mikesch</unclear></rs></rs>
+                  <lb/><rs type="person" ref="#amp_person_235"><unclear>Mikesch</unclear></rs>
                 </signed>
               </closer>
               <postscript>
