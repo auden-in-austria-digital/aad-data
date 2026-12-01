@@ -171,7 +171,7 @@
                   </persName>
                   <placeName>
                     <address>
-                        <lb/><rs type="place" ref="#amp_place_id_29">Hinterholz 6
+                        <lb/><rs type="place" ref="#amp_place_id_2">Hinterholz 6
                         <lb/>3062 Kirchstetten (Westbahn)</rs>
                      </address>   
                         <lb/>=================
@@ -188,31 +188,31 @@
               </p>
               <p>
                 <lb/>Es ist dies aber bedeutungslos, weil ich bereits heute
-                <lb/>von der Volkswagen-Versicherung ein Duplikat dieses
+                <lb/>von der <rs type="org" ref="#amp_organization_102">Volkswagen-Versicherung</rs> ein Duplikat dieses
                 <lb/>Formulares angefordert habe das ich dann sofort in
                 <lb/>Ihrem Vollmachtsnamen unterfertigen werde, sodaß ich
-                <lb/>in den nächsten Tagen den Entschädigungsbetrag von
-                <lb/>S 25.o8o,-- in Händen haben werde.
+                <lb/>in den nächsten Tagen den <rs ana="acdh:aad-transcript__0188.xml#ana_167">Entschädigungsbetrag von
+                <lb/>S 25.o8o,--</rs> in Händen haben werde.
               </p>
               <p>
-                <lb/>Wie mir Herr Hoffmann heute mitgeteilt hat, haben 
-                <lb/>Sie ein Konto bei der Schöller-Bank und werde ich
+                <lb/>Wie mir <rs type="person" ref="#amp_person_21">Herr Hoffmann</rs> heute mitgeteilt hat, haben 
+                <lb/>Sie ein Konto bei der <rs type="org" ref="#amp_organization_525">Schöller-Bank</rs> und werde ich
                 <lb/>dorthin den Betrag überweisen.
               </p>
               <p>
-                <lb/>Bezüglich Ring und Geld für Boras habe ich heute
+                <lb/>Bezüglich Ring und Geld für <rs type="person" ref="#amp_person_23">Boras</rs> habe ich heute
                 <lb/>mit Oberpolizeirat Dr. Amm gesprochen. Wir konnten
                 <lb/>aber aus dem Polizeiakt entnehmen, daß ein Ring 
-                <lb/>unter den Gegenständen des Verunglückten nicht
+                <lb/>unter den Gegenständen des <rs type="person" ref="#amp_person_23">Verunglückten</rs> nicht
                 <lb/>aufschien. Einen Koffer der verschlossen war und
                 <lb/>von der Polizei nicht geöffnet wurde, weil kein
-                <lb/>Schlüssel vorhanden war, wurde dem Herrn der Bot-
-                <lb/>schaft ausgefolgt. Ob darin ein Ring war ist natür-
+                <lb/>Schlüssel vorhanden war, wurde dem Herrn der <rs type="org" ref="#amp_organization_526">Bot-
+                <lb/>schaft</rs> ausgefolgt. Ob darin ein Ring war ist natür-
                 <lb/>lich unbekannt.
               </p>
               <p>
                 <lb/>Ich werde auf alle Fälle morgen wegen Ring und Geld
-                <lb/>bei der Botschaft vorsprechen.
+                <lb/>bei der <rs type="org" ref="#amp_organization_526">Botschaft</rs> vorsprechen.
               </p>
               <p>
                 <lb/><space unit="char" quantity="45"/>b.w.
@@ -241,7 +241,7 @@
                   <lb/>geschickt.
                 </p>
                 <p>
-                  <lb/><space unit="char" quantity="28"/>D.O.
+                  <lb/><space unit="char" quantity="28"/><rs type="person" ref="#amp_person_235">D.O.</rs>
                 </p>
                 <p>
                   <lb/>1 Beilage
