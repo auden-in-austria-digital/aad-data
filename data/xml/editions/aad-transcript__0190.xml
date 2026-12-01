@@ -182,7 +182,7 @@
               </opener>
               <p>
                 <lb/><space unit="char" quantity="5"/>Bezüglich der Versicherung muß ich noch um etwas
-                <lb/>Geduld bitten, weil die Versicherung noch nicht im
+                <lb/>Geduld bitten, weil die <rs type="org" ref="#amp_organization_102">Versicherung</rs> noch nicht im
                 <lb/>Besitz einer Urteilsausfertigung ist. Es wird dies aber
                 <lb/>in den nächsten Tagen geklärt sein und werde ich dann
                 <lb/>in der Lage sein Ihnen zu berichten.
@@ -192,7 +192,7 @@
                 <lb/>Schreiben an Herrn Kongos.
               </p>
               <p>
-                <lb/><space unit="char" quantity="5"/>Die Eltern des verstorbenen Jean Boras haben
+                <lb/><space unit="char" quantity="5"/>Die Eltern des verstorbenen <rs type="person" ref="#amp_person_23">Jean Boras</rs> haben
                 <lb/>nämlich nur dann Anspruch auf eine finanzielle Ent-
                 <lb/>schädigung, wenn sie in <hi rend="underline" hand="#type_black_mikesch">unverschuldeter Not lebten</hi>
                 <lb/>und von ihrem Sohn auf Grund einer gesetzlichen Unter-
@@ -201,16 +201,16 @@
                 <lb/>Boras zweifellos gegeben.
               </p>
               <p>
-                <lb/><space unit="char" quantity="5"/>Wenn aber die Eltern in Griechenland eine Rente
+                <lb/><space unit="char" quantity="5"/>Wenn aber die Eltern in <rs type="place" ref="#amp_place_id_358">Griechenland</rs> eine Rente
                 <lb/>bezogen haben oder sonst wie ein Einkommen hatten,
                 <lb/>das ihnen den Unterhalt sicherte, werden wir von der
-                <lb/>Versicherung nichts erhalten. Selbst dann nicht, wenn
-                <lb/>ihnen ihr Sohn monatlich die größten Beträge nachweis-
+                <lb/><rs type="org" ref="#amp_organization_102">Versicherung</rs> nichts erhalten. Selbst dann nicht, wenn
+                <lb/>ihnen ihr <rs type="person" ref="#amp_person_23">Sohn</rs> monatlich die größten Beträge nachweis-
                 <lb/>bar zugewendet hat.
               </p>
               <p>
                 <lb/><space unit="char" quantity="5"/>Ich hoffe, daß ich diese Fragen alle in nächster 
-                <lb/>Zeit klären und die Angelegenheit zu einem befriedigen-
+                <lb/>Zeit klären und die <rs ana="acdh:aad-transcript__0188.xml#ana_167">Angelegenheit</rs> zu einem befriedigen-
                 <lb/>dem Ende führen kann.
               </p>
               <closer>
