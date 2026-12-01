@@ -174,7 +174,7 @@
                         <lb/><rs type="place" ref="#amp_place_id_29">Hinterholz 6
                         <lb/>3062 Kirchstetten (Westbahn)</rs>
                      </address>   
-                      <lb/>=================
+                        <lb/>=================
                   </placeName>
                 </seg>
                 <salute>
@@ -202,7 +202,7 @@
               <p>
                 <lb/>Bezüglich Ring und Geld für Boras habe ich heute
                 <lb/>mit Oberpolizeirat Dr. Amm gesprochen. Wir konnten
-                <lb/>aus dem Polizeiakt entnehmen, daß ein Ring 
+                <lb/>aber aus dem Polizeiakt entnehmen, daß ein Ring 
                 <lb/>unter den Gegenständen des Verunglückten nicht
                 <lb/>aufschien. Einen Koffer der verschlossen war und
                 <lb/>von der Polizei nicht geöffnet wurde, weil kein
@@ -215,7 +215,7 @@
                 <lb/>bei der Botschaft vorsprechen.
               </p>
               <p>
-                <lb/>b.w.
+                <lb/><space unit="char" quantity="45"/>b.w.
               </p>
             </div>
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00567/" ed="1v" type="sheet"/>
@@ -225,10 +225,10 @@
                </p>  
                 <closer>  
                   <salute>
-                    <lb/>mit dem Ausdrucke vorzüglicher Hochachtung
+                    <lb/><space unit="char" quantity="5"/>mit dem Ausdrucke vorzüglicher Hochachtung
                   </salute>
                   <salute>
-                    <lb/>Ihr ergebener
+                    <lb/><space unit="char" quantity="17"/>Ihr ergebener
                   </salute>
                   <signed hand="#hand_black_mikesch">
                     <lb/><rs type="person" ref="#amp_person_235"><unclear>Mikesch</unclear></rs>
@@ -241,7 +241,7 @@
                   <lb/>geschickt.
                 </p>
                 <p>
-                  <lb/>D.O.
+                  <lb/><space unit="char" quantity="28"/>D.O.
                 </p>
                 <p>
                   <lb/>1 Beilage
