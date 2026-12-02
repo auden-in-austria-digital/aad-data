@@ -140,6 +140,7 @@
       <change who="#tfruehwirth" when-iso="2024-11-25">TEI/XML template populated with csv2xml.py</change>
       <change who="#tfruehwirth" when-iso="2024-11-25">physDesc and profileDesc populated</change>
       <change who="#tfruehwirth" when-iso="2024-08-20">Text transcribed; hands, languages, correspondence container structure, and entities marked up</change>
+      <change who="#tfruehwirth" when-iso="2026-12-02">Update event markup</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -204,21 +205,21 @@
               </salute>
             </opener>
             <p>
-              <lb/>Die maximum Besuchzeit, die billige Fahrkarten
+              <lb/>Die maximum <rs type="event" ref="#amp_event_id_531" ana="acdh:aad-transcript__0038.xml#ana_069">Besuchzeit</rs>, die billige Fahrkarten
               <lb/>zu bekommen ist drei Wochen .
             </p>
             <p>
-              <lb/>Also , <rs type="note" ana="acdh:aad-transcript__0038.xml#ana_069">habe bestellt (und dafür bezah<unclear>lt</unclear></rs>, mein
+              <lb/>Also , habe bestellt (und dafür bezah<unclear>lt</unclear>, mein
               <lb/>billige Fre<unclear>u</unclear>nd) so .
               <seg>
                 <lb/><hi rend="underline" hand="#hand_blue_auden">Dienstag, 24<hi rend="superscript">ten</hi>. Jan<unclear>u</unclear>ar , bei <rs type="org" ref="#amp_organization_94">Panam</rs>.<space unit="char" quantity="1"/></hi>
                 <lb/>Abfahrt.(<rs type="org" ref="#amp_organization_87">Scwechat</rs>.) 15&#xB7;05. Uhr.
-                <lb/>Ankunft(<rs type="org" ref="#amp_organization_96">Kennedy</rs>) <subst><del rend="overstrike" hand="#hand_blue_auden">22</del><add place="above" hand="#hand_blue_auden">21</add></subst> &#xB7; 10 (<rs type="place" ref="#amp_place_id_28">New York</rs> Zeit)
+                <lb/><rs type="event" ref="#amp_event_id_532">Ankunft(<rs type="org" ref="#amp_organization_96">Kennedy</rs>) <subst><del rend="overstrike" hand="#hand_blue_auden">22</del><add place="above" hand="#hand_blue_auden">21</add></subst> &#xB7; 10 (<rs type="place" ref="#amp_place_id_28">New York</rs> Zeit)</rs>
               </seg>
               <seg>
                 <lb/><hi rend="underline" hand="#hand_blue_auden">Dienstag. <del rend="overstrike" hand="#hand_blue_auden">Feb</del> 14<hi rend="superscript">ten</hi> Feb<unclear>u</unclear>ar. bei <rs type="org" ref="#amp_organization_94">Panam</rs></hi>
                 <lb/>Abfahrt( <rs type="org" ref="#amp_organization_96">Kennedy</rs> ) 19.00 Uhr
-                <lb/>Ankunft(<rs type="org" ref="#amp_organization_87">S<unclear><subst><del rend="overwritten" hand="#hand_blue_auden">z</del><add place="superimposed" hand="#hand_blue_auden">c</add></subst></unclear>wechat</rs>) Feb 15<hi rend="superscript">ten</hi>, 12&#xB7;20(<rs type="place" ref="#amp_place_id_1">Wien</rs>zeit.)
+                <lb/><rs type="event" ref="#amp_event_id_532">Ankunft(<rs type="org" ref="#amp_organization_87">S<unclear><subst><del rend="overwritten" hand="#hand_blue_auden">z</del><add place="superimposed" hand="#hand_blue_auden">c</add></subst></unclear>wechat</rs>) Feb 15<hi rend="superscript">ten</hi>, 12&#xB7;20(<rs type="place" ref="#amp_place_id_1">Wien</rs>zeit.)</rs>
               </seg>
             </p>
             <p>
