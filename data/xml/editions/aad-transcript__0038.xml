@@ -140,6 +140,7 @@
       <change who="#tfruehwirth" when-iso="2024-11-21">TEI/XML template populated with csv2xml.py</change>
       <change who="#tfruehwirth" when-iso="2024-11-21">physDesc and profileDesc populated</change>
       <change who="#tfruehwirth" when-iso="2024-11-25">Text transcribed; hands, languages, correspondence container structure, and entities marked up</change>
+      <change who="#tfruehwirth" when-iso="2026-12-02">Update event markup</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -206,7 +207,7 @@
             </opener>
             <p>
               <lb/>Ich finde dass es möglich ist f<unclear>ü</unclear>r
-              <lb/>mich <rs type="note" ana="#ana_069">Ih<unclear>n</unclear>en nach <rs type="place" ref="#amp_place_id_28">New York</rs> i<unclear>m</unclear> Feb<unclear>r</unclear>ar einzulade<unclear>m</unclear></rs> .
+              <lb/>mich <rs type="event" ref="#amp_event_id_531" ana="#ana_069">Ih<unclear>n</unclear>en nach <rs type="place" ref="#amp_place_id_28">New York</rs> i<unclear>m</unclear> Feb<unclear>r</unclear>ar einzulade<unclear>m</unclear></rs> .
             </p>
             <p>
               <lb/>Bitte lassen mich s<unclear>o</unclear> fort <unclear>w</unclear>i<unclear>ss</unclear>en .
