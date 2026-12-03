@@ -179,47 +179,47 @@
                 </dateline>
                 <seg>
                   <persName>
-                    <lb/><rs type="person" ref="#amp_person_1">W.H. Auden</rs>, Esq.,
+                    <lb/><space unit="char" quantity="1"/><rs type="person" ref="#amp_person_1">W.H. Auden</rs>, Esq.,
                   </persName>
-                    <lb/>Christ Church,
+                    <lb/><space unit="char" quantity="1"/>Christ Church,
                   <placeName>
-                    <lb/>Oxford.
+                    <lb/><space unit="char" quantity="1"/>Oxford.
                   </placeName>
                 </seg>
                 <salute>
-                  <lb/>Dear <rs type="person" ref="#amp_person_1">Wystan</rs>,
+                  <lb/><space unit="char" quantity="1"/>Dear <rs type="person" ref="#amp_person_1">Wystan</rs>,
                 </salute>
               </opener>
               <p>
-                <lb/>I am writing to you to make a quite informal enquiry as to whether there 
-                <lb/>might be any chance of your coming to Birkbeck one evening in the autumn to 
-                <lb/>read some of your poems.
+                <lb/><space unit="char" quantity="6"/>I am writing to you to make a quite informal enquiry as to whether there 
+                <lb/><space unit="char" quantity="1"/>might be any chance of your coming to Birkbeck one evening in the autumn to 
+                <lb/><space unit="char" quantity="1"/>read some of your poems.
               </p>
               <p>
-                <lb/>As I am sure you know, the undergraduates at Birkbeck mostly have full-
-                <lb/>time jobs during the day, and teaching begins at 6.0. Because of the exacting
-                <lb/>conditions under which they study, the number of times when we can invite
-                <lb/>outside speakers or lecturers is rather limited. But at the present time
-                <lb/>there are a considerable number of students who show great interet in their
-                <lb/>work and in literature generally. I know it would mean an enormous amount
-                <lb/>to them if you did feel able to come alog one evening. If you felt that you 
-                <lb/>would like to come we could arrange it any evening from Monday to Thursday
-                <lb/>about 6.0, or a little later if you preferred, and of course would hope that
-                <lb/>you would be able to stay and have some dinner afterwards.
+                <lb/><space unit="char" quantity="6"/>As I am sure you know, the undergraduates at Birkbeck mostly have full-
+                <lb/><space unit="char" quantity="1"/>time jobs during the day, and teaching begins at 6.0.<space unit="char" quantity="3"/>Because of the exacting
+                <lb/><space unit="char" quantity="1"/>conditions under which they study, the number of times when we can invite
+                <lb/><space unit="char" quantity="1"/>outside speakers or lecturers is rather limited.<space unit="char" quantity="3"/>But at the present time
+                <lb/><space unit="char" quantity="1"/>there are a considerable number of students who show great interest in their
+                <lb/><space unit="char" quantity="1"/>work and in literature generally.<space unit="char" quantity="3"/>I know it would mean an enormous amount
+                <lb/><space unit="char" quantity="1"/>to them if you did feel able to come along one evening.<space unit="char" quantity="3"/>If you felt that you 
+                <lb/><space unit="char" quantity="1"/>would like to come we could arrange it any evening from Monday to Thursday
+                <lb/><space unit="char" quantity="1"/>about 6.0, or a little later if you preferred, and of course would hope that
+                <lb/><space unit="char" quantity="1"/>you would be able to stay and have some dinner afterwards.
               </p>
               <p>
-                <lb/>Rita seems to be getting on very well with her research at the Mayo
-                <lb/>Clinic, but does not care for the Mid-West very much. I am going out to
+                <lb/><space unit="char" quantity="6"/>Rita seems to be getting on very well with her research at the Mayo
+                <lb/><space unit="char" quantity="1"/>Clinic, but does not care for the Mid-West very much.<space unit="char" quantity="3"/>I am going out to
                 <lb/>India in connection with my book on August l3th for about six weeks, but we hope 
-                <lb/>to get a week's holiday together at the beginning of October in England.
-                <lb/>Perhaps we shall see you then.
+                <lb/><space unit="char" quantity="1"/>to get a week's holiday together at the beginning of October in England.
+                <lb/><space unit="char" quantity="1"/>Perhaps we shall see you then.
               </p>
               <closer>
                 <salute>
-                  <lb/>In any case, my very best wishes,
+                  <lb/><space unit="char" quantity="6"/>In any case, my very best wishes,
                 </salute>
                 <salute>
-                  <lb/>Yours,
+                  <lb/><space unit="char" quantity="44"/>Yours,
                 </salute>
                 <signed hand="#hand_black_mudford">
                   <lb/>Peter.
