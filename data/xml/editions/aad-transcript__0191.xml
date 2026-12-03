@@ -67,6 +67,7 @@
           <witness n="1">
             <msDesc>
               <msIdentifier>
+                <institution ref="https://d-nb.info/gnd/108876889X">Office of the State Government of Lower Austria</institution>
                 <repository ref="https://d-nb.info/gnd/1059828367">Archives of Contemporary Arts</repository>
                 <collection>Documentation Center for Literature in Lower Austria</collection>
                 <idno>LS-Aud 2.55</idno>
@@ -88,10 +89,12 @@
                   </supportDesc>
                 </objectDesc>
                 <handDesc>
-                  <handNote/>
+                  <handNote xml:id="hand_black_mudford" scribeRef="#amp_person_xx" medium="ink-black">Handwriting in black ink by Peter Mudford</handNote>
+                  <handNote xml:id="hand_blue_unident_0191" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
                 </handDesc>
                 <typeDesc>
-                  <typeNote/>
+                  <typeNote xml:id="type_black_mudford" scribeRef="#amp_person_xx" medium="type">Typewriting in black ink by Peter Mudford</typeNote>
+                  <typeNote xml:id="print_birkbeck" scribeRef="#amp_organization_xx" medium="print">Preprinted writing authored by Birkbeck College</typeNote>
                 </typeDesc>
               </physDesc>
               <history>
@@ -115,11 +118,26 @@
     </encodingDesc>
     <profileDesc>
       <langUsage>
-        <language ident=""/>
+        <language ident="en"/>
       </langUsage>
+      <correspDesc>
+        <correspAction type="sent">
+          <date notBefore-iso="1973-08-02T00:00:00+01:00"/>
+        </correspAction>
+        <correspAction type="transmitted">
+          <persName ref="#amp_person_1">Auden, W. H.</persName>
+          <placeName><rs type="place" ref="#amp_place_id_46">Oxford</rs></placeName>
+        </correspAction>
+        <correspAction type="received">
+          <persName ref="#amp_person_1">Auden, W. H.</persName>
+          <placeName><rs type="place" ref="#amp_place_id_5">Kirchstetten</rs></placeName>
+        </correspAction>
+      </correspDesc>
     </profileDesc>
     <revisionDesc status="draft">
-      <change who="#tfruehwirth" when-iso="2026-12-01">TEI/XML template populated with csv2xml.py</change>
+      <change who="#smayer" when-iso="2026-12-01">TEI/XML template populated with csv2xml.py</change>
+      <change who="#smayer" when-iso="2026-12-03">physDesc and profileDesc populated</change>
+      <change who="#smayer" when-iso="2026-12-03">Text transcribed; hands, languages, correspondence container structure, entities marked up</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -132,10 +150,89 @@
   </facsimile>
   <text>
     <body>
-      <div type="transcription" xml:id="transcription_aad_0191" xml:lang="">
-        <div/>
+      <div type="transcription" xml:id="transcription_aad_0191" xml:lang="en">
+          <div type="letter">
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00572/" ed="1r" type="sheet"/>
+            <div type="letter_message" hand="#type_black_mudford">
+              <opener>
+                <seg hand="#print_birkbeck">
+                  <orgName>
+                    <lb/><rs type="org" ref="#amp_organization_xx">BIRKBECK COLLEGE
+                    <lb/><hi rend="italic" hand="#print_cccs">University of London</hi></rs></orgName>
+                    <lb/>
+                  </seg>
+                <seg hand="#print_birkbeck">
+                   <lb/>Department of English
+                   <lb/>01-580 6622
+                  <lb/>
+                </seg>
+                <seg hand="#print_birkbeck">
+                  <address>
+                    <lb/><rs type="place" ref="#amp_place_id_5">Malet Street
+                    <lb/>London, W.C.1</rs>
+                  </address>
+                </seg>
+                <dateline>  
+                  <date>
+                    <lb/><space unit="char" quantity="33"/>2nd August, l973.
+                  </date>
+                </dateline>
+                <seg>
+                  <persName>
+                    <lb/><rs type="person" ref="#amp_person_1">W.H. Auden</rs>, Esq.,
+                  </persName>
+                    <lb/>Christ Church,
+                  <placeName>
+                    <lb/>Oxford.
+                  </placeName>
+                </seg>
+                <salute>
+                  <lb/>Dear <rs type="person" ref="#amp_person_1">Wystan</rs>,
+                </salute>
+              </opener>
+              <p>
+                <lb/>I am writing to you to make a quite informal enquiry as to whether there 
+                <lb/>might be any chance of your coming to Birkbeck one evening in the autumn to 
+                <lb/>read some of your poems.
+              </p>
+              <p>
+                <lb/>As I am sure you know, the undergraduates at Birkbeck mostly have full-
+                <lb/>time jobs during the day, and teaching begins at 6.0. Because of the exacting
+                <lb/>conditions under which they study, the number of times when we can invite
+                <lb/>outside speakers or lecturers is rather limited. But at the present time
+                <lb/>there are a considerable number of students who show great interet in their
+                <lb/>work and in literature generally. I know it would mean an enormous amount
+                <lb/>to them if you did feel able to come alog one evening. If you felt that you 
+                <lb/>would like to come we could arrange it any evening from Monday to Thursday
+                <lb/>about 6.0, or a little later if you preferred, and of course would hope that
+                <lb/>you would be able to stay and have some dinner afterwards.
+              </p>
+              <p>
+                <lb/>Rita seems to be getting on very well with her research at the Mayo
+                <lb/>Clinic, but does not care for the Mid-West very much. I am going out to
+                <lb/>India in connection with my book on August l3th for about six weeks, but we hope 
+                <lb/>to get a week's holiday together at the beginning of October in England.
+                <lb/>Perhaps we shall see you then.
+              </p>
+              <closer>
+                <salute>
+                  <lb/>In any case, my very best wishes,
+                </salute>
+                <salute>
+                  <lb/>Yours,
+                </salute>
+                <signed hand="#hand_black_mudford">
+                  <lb/>Peter.
+                </signed>
+              </closer>
+             </div>
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00573/" ed="1v" type="sheet"/>
+            <div>
+              <ab hand="#hand_blue_unident_0191">
+                <lb/>73
+              </ab>
+            </div>
+          </div>
       </div>
     </body>
   </text>
