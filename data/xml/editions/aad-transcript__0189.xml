@@ -158,11 +158,13 @@
                   <lb/><placeName><address><rs type="place" ref="#amp_place_id_813">1030 Wien III, Landstr. Hauptstr. 14</rs></address></placeName>
                   <lb/>Tel. 73 14 25
                   <lb/>Postscheckkonto 140.177
+                  <lb/>
                 </seg>
                 <dateline>  
                   <date>
                     <lb/><space unit="char" quantity="31"/><rs type="place" ref="#amp_place_id_1">Wien</rs>, am 16. April 1969
                   </date>
+                    <lb/>
                 </dateline>
                 <seg>
                   <lb/>Herrn
