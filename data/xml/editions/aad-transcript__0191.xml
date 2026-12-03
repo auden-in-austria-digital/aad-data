@@ -209,9 +209,9 @@
               </p>
               <p>
                 <lb/><space unit="char" quantity="6"/><rs type="person" ref="#amp_person_847">Rita</rs> seems to be getting on very well with her research at the <rs type="org" ref="#amp_organization_529">Mayo
-                <lb/><space unit="char" quantity="1"/>Clinic</rs>, but does not care for the M<subst><del rend="erased" hand="#type_black_mudford"><gap quantity="1" unit="char"></gap></del><add place="superimposed" hand="#type_black_mudford">i</add></subst>d-West very much.<space unit="char" quantity="3"/>I am going out to
-                <lb/>India in connection with my book on August l3th for about six weeks, but we hope 
-                <lb/><space unit="char" quantity="1"/>to get a week's holiday together at the beginning of October in England.
+                <lb/><space unit="char" quantity="1"/>Clinic</rs>, but does not care for the <rs type="place" ref="#amp_place_id_816">M<subst><del rend="erased" hand="#type_black_mudford"><gap quantity="1" unit="char"></gap></del><add place="superimposed" hand="#type_black_mudford">i</add></subst>d-West</rs> very much.<space unit="char" quantity="3"/>I am going out to
+                <lb/><rs type="place" ref="#amp_place_id_98">India</rs> in connection with my <rs type="lit_work" ref="#lit_work_id_581">book</rs> on August l3th for about six weeks, but we hope 
+                <lb/><space unit="char" quantity="1"/>to get a week's holiday together at the beginning of October in <rs type="place" ref="#amp_place_id_239">England</rs>.
                 <lb/><space unit="char" quantity="1"/>Perhaps we shall see you then.
               </p>
               <closer>
