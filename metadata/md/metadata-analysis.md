@@ -187,6 +187,7 @@ doc
 0191                   Mudford, Peter                                                                                                                    Typed Letter Signed Peter Mudford to W. H. Auden 1973-08-02                         London
 0192                      Mussi, Ingo                                                                                                                       Typed Letter Signed Ingo Mussi to W. H. Auden 1972-09-04                         Vienna
 0193                 Nabokov, Nicolas                                                                                                                  Typed Letter Signed Nicolas Nabokov to W. H. Auden 1970-07-20                   Aspen, Colo.
+0194                      Opel, Adolf                                                                                                                       Typed Letter Signed Adolf Opel to W. H. Auden 1970-06-03                         Vienna
 0146                     Auden, W. H.                                                                                                                      Typed Letter Signed W. H. Auden to Felix Braun 1958-11-03                  New York City
 0144                             N.N.                                                                                                                      Photograph N.N. House Hinterholz 6 1958-01-07--1973-09-28                   Kirchstetten
 0145                     Auden, W. H.                                                                                                                                 Telegram W. H. Auden to Herta Staub 1963-07-24                   Kirchstetten
@@ -234,30 +235,30 @@ dtype: int64
 ### `df.info()`
 ```
 <class 'pandas.DataFrame'>
-RangeIndex: 540 entries, 0 to 539
+RangeIndex: 542 entries, 0 to 541
 Data columns (total 19 columns):
  #   Column          Non-Null Count  Dtype
 ---  ------          --------------  -----
- 0   img             540 non-null    int64
- 1   lrx             540 non-null    int64
- 2   lry             540 non-null    int64
- 3   width           540 non-null    int64
- 4   height          540 non-null    int64
- 5   type            540 non-null    str  
- 6   ed              540 non-null    str  
- 7   doc             540 non-null    str  
- 8   title           540 non-null    str  
- 9   author          540 non-null    str  
- 10  author-uri      540 non-null    str  
- 11  notBefore-iso   540 non-null    str  
- 12  notAfter-iso    540 non-null    str  
- 13  place           540 non-null    str  
- 14  place-uri       540 non-null    str  
- 15  repository      540 non-null    str  
- 16  repository-uri  540 non-null    str  
- 17  collection      540 non-null    str  
- 18  idno            540 non-null    str  
+ 0   img             542 non-null    int64
+ 1   lrx             542 non-null    int64
+ 2   lry             542 non-null    int64
+ 3   width           542 non-null    int64
+ 4   height          542 non-null    int64
+ 5   type            542 non-null    str  
+ 6   ed              542 non-null    str  
+ 7   doc             542 non-null    str  
+ 8   title           542 non-null    str  
+ 9   author          542 non-null    str  
+ 10  author-uri      542 non-null    str  
+ 11  notBefore-iso   542 non-null    str  
+ 12  notAfter-iso    542 non-null    str  
+ 13  place           542 non-null    str  
+ 14  place-uri       542 non-null    str  
+ 15  repository      542 non-null    str  
+ 16  repository-uri  542 non-null    str  
+ 17  collection      542 non-null    str  
+ 18  idno            542 non-null    str  
 dtypes: int64(5), str(14)
-memory usage: 80.3 KB
+memory usage: 80.6 KB
 
 ```
