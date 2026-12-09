@@ -30,9 +30,9 @@
         <edition>
           <title level="a">Typed Letter Signed Ingo Mussi to W. H. Auden 1972-09-04</title>
           <interpGrp>
-            <interp>
+            <interp xml:id="ana_170">
               <desc/>
-              <respons resp="#ahechtl #smayer #tfruehwirth" locus="value"/>
+              <respons resp="#smayer #tfruehwirth" locus="value"/>
               <certainty locus="value"/>
             </interp>
           </interpGrp>
@@ -89,11 +89,11 @@
                   </supportDesc>
                 </objectDesc>
                 <handDesc>
-                  <handNote xml:id="hand_blue_mussi" scribeRef="#amp_person_xx" medium="ink-black">Handwriting in blue ink by Ingo Mussi</handNote>
+                  <handNote xml:id="hand_blue_mussi" scribeRef="#amp_person_285" medium="ink-black">Handwriting in blue ink by Ingo Mussi</handNote>
                   <handNote xml:id="hand_blue_unident_0192" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
                 </handDesc>
                 <typeDesc>
-                  <typeNote xml:id="type_black_mussi" scribeRef="#amp_person_xx" medium="type">Typewriting in black ink by Ingo Mussi</typeNote>
+                  <typeNote xml:id="type_black_mussi" scribeRef="#amp_person_285" medium="type">Typewriting in black ink by Ingo Mussi</typeNote>
                   <typeNote xml:id="print_bundeskanzleramt" scribeRef="#amp_organization_164" medium="print">Preprinted writing authored by Bundeskanzleramt</typeNote>
                 </typeDesc>
               </physDesc>
@@ -185,7 +185,7 @@
               <p>
                 <lb/><space unit="char" quantity="17"/>Nevertheless I must ask you to to keep me
                 <lb/><space unit="char" quantity="12"/>up to date and inform me of further developments
-                <lb/><space unit="char" quantity="12"/>in your case, so that <rs type="org" ref="#amp_organization_164">we</rs> can act without delay.
+                <lb/><space unit="char" quantity="12"/>in your case, so that <rs ana="#ana_170"><rs type="org" ref="#amp_organization_164">we</rs> can act without delay</rs>.
               </p>
               <closer>
                 <salute>
