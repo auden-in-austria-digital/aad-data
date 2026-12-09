@@ -159,37 +159,37 @@
                 </seg>
                 <dateline>  
                   <date>
-                    <lb/><space unit="char" quantity="33"/>Vienna, September 4th 1972
+                    <lb/><space unit="char" quantity="40"/>Vienna, September 4th 1972
                   </date>
                 </dateline>
                 <seg>
-                    <lb/>Legationsrat
+                  <lb/><space unit="char" quantity="1"/>Legationsrat
                   <persName>
                     <lb/>Dr. Ingo MUSSI
                   </persName>
                 </seg>
                 <salute>
-                  <lb/><space unit="char" quantity="1"/>Dear <rs type="person" ref="#amp_person_1">Professor Auden</rs> ,
+                  <lb/><space unit="char" quantity="12"/>Dear <rs type="person" ref="#amp_person_1">Professor Auden</rs> ,
                 </salute>
               </opener>
               <p>
-                <lb/>I do not think it will be necessary
-                <lb/>for you to come to see me on Thursday.
-                <lb/>After having spoken once again to Dr. VRANITZKY
-                <lb/>of the Federal Ministry of Finance I should
-                <lb/>simply ask that you instruct your <foreign xml:lang="de">Rechtsanwalt</foreign>
-                <lb/>to contact Dr. VRANITZKY (1o1o Wien, Himmel-
-                <lb/>pfortgasse 8, Tel.: 52 35 11) immediately after
-                <lb/>receiving word from the <foreign xml:lang="de">Finanzlandesdirektion</foreign>.
+                <lb/><space unit="char" quantity="17"/>I do not think it will be necessary
+                <lb/><space unit="char" quantity="12"/>for you to come to see me on Thursday.
+                <lb/><space unit="char" quantity="12"/>After having spoken once again to Dr. VRANITZKY
+                <lb/><space unit="char" quantity="12"/>of the Federal Ministry of Finance I should
+                <lb/><space unit="char" quantity="12"/>simply ask that you instruct your <foreign xml:lang="de">Rechtsanwalt</foreign>
+                <lb/><space unit="char" quantity="12"/>to contact Dr. VRANITZKY (1o1o Wien, Himmel-
+                <lb/><space unit="char" quantity="12"/>pfortgasse 8, Tel.: 52 35 11) immediately after
+                <lb/><space unit="char" quantity="12"/>receiving word from the <foreign xml:lang="de">Finanzlandesdirektion</foreign>.
               </p>
               <p>
-                <lb/>Nevertheless I must ask you to to keep me
-                <lb/>up to date and inform me of further developments
-                <lb/>in your case, so that we can act without delay.
+                <lb/><space unit="char" quantity="17"/>Nevertheless I must ask you to to keep me
+                <lb/><space unit="char" quantity="12"/>up to date and inform me of further developments
+                <lb/><space unit="char" quantity="12"/>in your case, so that we can act without delay.
               </p>
               <closer>
                 <salute>
-                  <lb/><space unit="char" quantity="6"/>Yours sincerely ,
+                  <lb/><space unit="char" quantity="35"/>Yours sincerely ,
                 </salute>
                 <signed hand="#hand_blue_mussi">
                   <lb/><rs type="person" ref="#amp_person_849">Ingo Mussi</rs>
@@ -197,14 +197,14 @@
               </closer>
                 <postscript>
                   <p>
-                    <lb/>Prof.
+                    <lb/><space unit="char" quantity="12"/>Prof.
                    <persName>
-                     <lb/>Wystan Hugh AUDEN
+                     <lb/><space unit="char" quantity="12"/>Wystan Hugh AUDEN
                    </persName>
                    <placeName>
                      <address>
-                       <lb/><rs type="place" ref="#amp_place_id_2">Hinterholz 6
-                       <lb/><hi rend="underline" hand="#type_black_mussi">3062<space unit="char" quantity="2"/>Kirchstetten<space unit="char" quantity="2"/></hi></rs>
+                       <lb/><space unit="char" quantity="12"/><rs type="place" ref="#amp_place_id_2">Hinterholz 6
+                       <lb/><space unit="char" quantity="12"/><hi rend="underline" hand="#type_black_mussi">3062<space unit="char" quantity="2"/>Kirchstetten<space unit="char" quantity="2"/></hi></rs>
                      </address>
                    </placeName>
                   </p>
