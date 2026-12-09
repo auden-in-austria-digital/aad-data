@@ -144,6 +144,7 @@
       <change who="#tfruehwirth" when-iso="2024-11-28">TEI/XML template populated with csv2xml.py</change>
       <change who="#tfruehwirth" when-iso="2024-11-28">physDesc and profileDesc populated</change>
       <change who="#tfruehwirth" when-iso="2024-12-02">Text transcribed; hands, languages, correspondence container structure, and entities marked up</change>
+      <change who="#tfruehwirth" when-iso="2026-12-09">Update event markup</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -210,9 +211,9 @@
               </salute>
             </opener>
             <p>
-              <lb/>Besten Dank für deinen Brief.
-              <lb/>Ich <del rend="overstrike" hand="#hand_blue_auden">must</del> muss richtig sagen dass <rs type="person" ref="#amp_person_4">Chester</rs>
-              <lb/>hat mir ein Gebu<unclear>r</unclear>tstelegram geschickt
+              <lb/><rs type="event" ref="#amp_event_id_537">Besten Dank für deinen Brief.</rs>
+              <lb/>Ich <del rend="overstrike" hand="#hand_blue_auden">must</del> muss richtig sagen dass <rs type="event" ref="#amp_event_id_538"><rs type="person" ref="#amp_person_4">Chester</rs>
+              <lb/>hat mir ein Gebu<unclear>r</unclear>tstelegram geschickt</rs>
               <lb/>aber kein Brief so dass ich wei<unclear>s</unclear>s nicht
               <lb/>we<subst><del rend="overwritten" hand="#hand_blue_auden">en</del><add place="superimposed" hand="#hand_blue_auden">n</add></subst><unclear>n</unclear> oder wann er nach <rs type="place" ref="#amp_place_id_10">Osterreich</rs> kommt.
             </p>
@@ -223,7 +224,7 @@
             </p>
             <p>
               <lb/>Ich glaube es wäre vernünftig am 15<hi rend="superscript">te<unclear>n</unclear></hi>
-              <lb/><rs type="org" ref="#amp_organization_94">Panam</rs> anzurufen zu wissen we<subst><del rend="overwritten" hand="#hand_blue_auden"><unclear>e</unclear></del><add place="superimposed" hand="#hand_blue_auden">n</add></subst>n de<unclear>n</unclear> Flug
+              <lb/><rs type="org" ref="#amp_organization_94">Panam</rs> anzurufen zu wissen we<subst><del rend="overwritten" hand="#hand_blue_auden"><unclear>e</unclear></del><add place="superimposed" hand="#hand_blue_auden">n</add></subst>n de<unclear>n</unclear> <rs type="event" ref="#amp_event_id_453">Flug</rs>
               <lb/>punktlich kommt.
             </p>
             <p>
