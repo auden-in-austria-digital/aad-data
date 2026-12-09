@@ -154,18 +154,18 @@
               <opener>
                 <seg hand="#print_bundeskanzleramt">
                   <orgName>
-                    <lb/><rs type="org" ref="#amp_organization_xx"><foreign xml:lang="de">BUNDESKANZLERAMT</foreign></rs></orgName>
-                    <lb/><foreign xml:lang="de">Kabinett des Bundeskanzlers</foreign>
+                    <lb/><rs type="org" ref="#amp_organization_164"><foreign xml:lang="de">BUNDESKANZLERAMT</foreign></rs></orgName>
+                    <lb/><foreign xml:lang="de">Kabinett des <rs type="person" ref="#amp_person_282">Bundeskanzlers</rs></foreign>
                 </seg>
                 <dateline>  
                   <date>
-                    <lb/><space unit="char" quantity="40"/>Vienna, September 4th 1972
+                    <lb/><space unit="char" quantity="40"/><rs type="place" ref="#amp_place_id_1">Vienna</rs>, September 4th 1972
                   </date>
                 </dateline>
                 <seg>
-                  <lb/><space unit="char" quantity="1"/>Legationsrat
+                    <lb/><space unit="char" quantity="1"/>Legationsrat
                   <persName>
-                    <lb/>Dr. Ingo MUSSI
+                    <lb/><rs type="person" ref="#amp_person_285">Dr. Ingo MUSSI</rs>
                   </persName>
                 </seg>
                 <salute>
@@ -175,31 +175,31 @@
               <p>
                 <lb/><space unit="char" quantity="17"/>I do not think it will be necessary
                 <lb/><space unit="char" quantity="12"/>for you to come to see me on Thursday.
-                <lb/><space unit="char" quantity="12"/>After having spoken once again to Dr. VRANITZKY
-                <lb/><space unit="char" quantity="12"/>of the Federal Ministry of Finance I should
+                <lb/><space unit="char" quantity="12"/>After having spoken once again to <rs type="person" ref="#amp_person_850">Dr. VRANITZKY</rs>
+                <lb/><space unit="char" quantity="12"/>of the <rs type="org" ref="#amp_organization_161">Federal Ministry of Finance</rs> I should
                 <lb/><space unit="char" quantity="12"/>simply ask that you instruct your <foreign xml:lang="de">Rechtsanwalt</foreign>
-                <lb/><space unit="char" quantity="12"/>to contact Dr. VRANITZKY (1o1o Wien, Himmel-
-                <lb/><space unit="char" quantity="12"/>pfortgasse 8, Tel.: 52 35 11) immediately after
-                <lb/><space unit="char" quantity="12"/>receiving word from the <foreign xml:lang="de">Finanzlandesdirektion</foreign>.
+                <lb/><space unit="char" quantity="12"/>to contact Dr. VRANITZKY (<rs type="place" ref="#amp_place_id_818">1o1o Wien, Himmel-
+                <lb/><space unit="char" quantity="12"/>pfortgasse 8</rs>, Tel.: 52 35 11) immediately after
+                <lb/><space unit="char" quantity="12"/>receiving word from the <rs type="org" ref="#amp_organization_158"><foreign xml:lang="de">Finanzlandesdirektion</foreign></rs>.
               </p>
               <p>
                 <lb/><space unit="char" quantity="17"/>Nevertheless I must ask you to to keep me
                 <lb/><space unit="char" quantity="12"/>up to date and inform me of further developments
-                <lb/><space unit="char" quantity="12"/>in your case, so that we can act without delay.
+                <lb/><space unit="char" quantity="12"/>in your case, so that <rs type="org" ref="#amp_organization_164">we</rs> can act without delay.
               </p>
               <closer>
                 <salute>
                   <lb/><space unit="char" quantity="35"/>Yours sincerely ,
                 </salute>
                 <signed hand="#hand_blue_mussi">
-                  <lb/><rs type="person" ref="#amp_person_849">Ingo Mussi</rs>
+                  <lb/><rs type="person" ref="#amp_person_285">Ingo Mussi</rs>
                 </signed>
               </closer>
                 <postscript>
                   <p>
                     <lb/><space unit="char" quantity="12"/>Prof.
                    <persName>
-                     <lb/><space unit="char" quantity="12"/>Wystan Hugh AUDEN
+                     <lb/><space unit="char" quantity="12"/><rs type="person" ref="#amp_person_1">Wystan Hugh AUDEN</rs>
                    </persName>
                    <placeName>
                      <address>
