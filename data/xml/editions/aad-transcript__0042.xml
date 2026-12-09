@@ -140,6 +140,7 @@
       <change who="#tfruehwirth" when-iso="2024-12-02">TEI/XML template populated with csv2xml.py</change>
       <change who="#tfruehwirth" when-iso="2024-12-02">physDesc and profileDesc populated</change>
       <change who="#tfruehwirth" when-iso="2024-12-03">Text transcribed; hands, languages, correspondence container structure, and entities marked up</change>
+      <change who="#tfruehwirth" when-iso="2026-12-09">Update event markup</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -210,7 +211,7 @@
             <p>
               <lb/>Also,<subst><del rend="overstrike" hand="#hand_blue_auden"><unclear>i</unclear>st</del><add place="above" hand="#hand_blue_auden">wäre</add></subst> <del rend="overstrike" hand="#hand_blue_auden">est</del> es möglich <rs type="note" ana="acdh:aad-transcript__0038.xml#ana_069">f<unclear>u</unclear>r <subst><del rend="overwritten" hand="#hand_blue_auden"><unclear>d</unclear></del><add place="superimposed" hand="#hand_blue_auden">D</add></subst>ich
               <lb/>und <rs type="person" ref="#amp_person_240">Christa</rs> ein bische<unclear>n</unclear> frühe<unclear>r</unclear>, Freita<unclear>g</unclear>,27<hi rend="superscript">te<unclear>n</unclear></hi>
-              <lb/>Januar, zum beispiel, zu kommen</rs> ?
+              <lb/>Januar, zum beispiel, zu <rs type="event" ref="#amp_event_id_531">kommen</rs></rs> ?
             </p>
             <closer>
               <salute>
