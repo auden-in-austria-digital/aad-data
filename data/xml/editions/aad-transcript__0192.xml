@@ -67,6 +67,7 @@
           <witness n="1">
             <msDesc>
               <msIdentifier>
+                <institution ref="https://d-nb.info/gnd/108876889X">Office of the State Government of Lower Austria</institution>
                 <repository ref="https://d-nb.info/gnd/1059828367">Archives of Contemporary Arts</repository>
                 <collection>Documentation Center for Literature in Lower Austria</collection>
                 <idno>LS-Aud 2.56</idno>
@@ -75,7 +76,7 @@
                 <objectDesc>
                   <supportDesc>
                     <support>
-                      <watermark/>
+                      <watermark facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00574/ https://iiif.acdh.oeaw.ac.at/aad/aad_00575/">Neusiedler Japan Post</watermark>
                       <dimensions unit="mm" facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00574/">
                         <width>209</width>
                         <height>296</height>
@@ -88,10 +89,12 @@
                   </supportDesc>
                 </objectDesc>
                 <handDesc>
-                  <handNote/>
+                  <handNote xml:id="hand_blue_mussi" scribeRef="#amp_person_xx" medium="ink-black">Handwriting in blue ink by Ingo Mussi</handNote>
+                  <handNote xml:id="hand_blue_unident_0192" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
                 </handDesc>
                 <typeDesc>
-                  <typeNote/>
+                  <typeNote xml:id="type_black_mussi" scribeRef="#amp_person_xx" medium="type">Typewriting in black ink by Ingo Mussi</typeNote>
+                  <typeNote xml:id="print_bundeskanzleramt" scribeRef="#amp_organization_164" medium="print">Preprinted writing authored by Bundeskanzleramt</typeNote>
                 </typeDesc>
               </physDesc>
               <history>
@@ -115,11 +118,23 @@
     </encodingDesc>
     <profileDesc>
       <langUsage>
-        <language ident=""/>
+        <language ident="en"/>
+        <language ident="de"/>
       </langUsage>
+      <correspDesc>
+        <correspAction type="sent">
+          <date notBefore-iso="1972-09-04T00:00:00+01:00"/>
+        </correspAction>
+        <correspAction type="received">
+          <persName ref="#amp_person_1">Auden, W. H.</persName>
+          <placeName><rs type="place" ref="#amp_place_id_5">Kirchstetten</rs></placeName>
+        </correspAction>
+      </correspDesc>
     </profileDesc>
     <revisionDesc status="draft">
-      <change who="#tfruehwirth" when-iso="2026-12-03">TEI/XML template populated with csv2xml.py</change>
+      <change who="#smayer" when-iso="2026-12-03">TEI/XML template populated with csv2xml.py</change>
+      <change who="#smayer" when-iso="2026-12-09">physDesc and profileDesc populated</change>
+      <change who="#smayer" when-iso="2026-12-09">Text transcribed; hands, languages, correspondence container structure, entities marked up</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -132,10 +147,76 @@
   </facsimile>
   <text>
     <body>
-      <div type="transcription" xml:id="transcription_aad_0192" xml:lang="">
-        <div/>
+      <div type="transcription" xml:id="transcription_aad_0192" xml:lang="en">
+          <div type="letter">
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00574/" ed="1r" type="sheet"/>
+            <div type="letter_message" hand="#type_black_mussi">
+              <opener>
+                <seg hand="#print_bundeskanzleramt">
+                  <orgName>
+                    <lb/><rs type="org" ref="#amp_organization_xx"><foreign xml:lang="de">BUNDESKANZLERAMT</foreign></rs></orgName>
+                    <lb/><foreign xml:lang="de">Kabinett des Bundeskanzlers</foreign>
+                </seg>
+                <dateline>  
+                  <date>
+                    <lb/><space unit="char" quantity="33"/>Vienna, September 4th 1972
+                  </date>
+                </dateline>
+                <seg>
+                    <lb/>Legationsrat
+                  <persName>
+                    <lb/>Dr. Ingo MUSSI
+                  </persName>
+                </seg>
+                <salute>
+                  <lb/><space unit="char" quantity="1"/>Dear <rs type="person" ref="#amp_person_1">Professor Auden</rs> ,
+                </salute>
+              </opener>
+              <p>
+                <lb/>I do not think it will be necessary
+                <lb/>for you to come to see me on Thursday.
+                <lb/>After having spoken once again to Dr. VRANITZKY
+                <lb/>of the Federal Ministry of Finance I should
+                <lb/>simply ask that you instruct your <foreign xml:lang="de">Rechtsanwalt</foreign>
+                <lb/>to contact Dr. VRANITZKY (1o1o Wien, Himmel-
+                <lb/>pfortgasse 8, Tel.: 52 35 11) immediately after
+                <lb/>receiving word from the <foreign xml:lang="de">Finanzlandesdirektion</foreign>.
+              </p>
+              <p>
+                <lb/>Nevertheless I must ask you to to keep me
+                <lb/>up to date and inform me of further developments
+                <lb/>in your case, so that we can act without delay.
+              </p>
+              <closer>
+                <salute>
+                  <lb/><space unit="char" quantity="6"/>Yours sincerely ,
+                </salute>
+                <signed hand="#hand_blue_mussi">
+                  <lb/><rs type="person" ref="#amp_person_849">Ingo Mussi</rs>
+                </signed>
+              </closer>
+                <postscript>
+                  <p>
+                    <lb/>Prof.
+                   <persName>
+                     <lb/>Wystan Hugh AUDEN
+                   </persName>
+                   <placeName>
+                     <address>
+                       <lb/><rs type="place" ref="#amp_place_id_2">Hinterholz 6
+                       <lb/><hi rend="underline" hand="#type_black_mussi">3062<space unit="char" quantity="2"/>Kirchstetten<space unit="char" quantity="2"/></hi></rs>
+                     </address>
+                   </placeName>
+                  </p>
+                </postscript>
+            </div>
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00575/" ed="1v" type="sheet"/>
+            <div>
+              <ab hand="#hand_blue_unident_0192">
+                <lb/>22
+              </ab>
+            </div>
+          </div>
       </div>
     </body>
   </text>
