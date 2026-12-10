@@ -89,11 +89,11 @@
                   </supportDesc>
                 </objectDesc>
                 <handDesc>
-                  <handNote xml:id="hand_black_opel" scribeRef="#amp_person_xx" medium="ink-black">Handwriting in black ink by Adolf Opel</handNote>
+                  <handNote xml:id="hand_black_opel" scribeRef="#amp_person_87" medium="ink-black">Handwriting in black ink by Adolf Opel</handNote>
                   <handNote xml:id="hand_blue_unident_0194" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
                 </handDesc>
                 <typeDesc>
-                  <typeNote xml:id="type_black_opel" scribeRef="#amp_person_xx" medium="type">Typewriting in black ink by Adolf Opel</typeNote>
+                  <typeNote xml:id="type_black_opel" scribeRef="#amp_person_87" medium="type">Typewriting in black ink by Adolf Opel</typeNote>
                 </typeDesc>
               </physDesc>
               <history>
@@ -125,6 +125,7 @@
         </correspAction>
         <correspAction type="received">
           <persName ref="#amp_person_1">Auden, W. H.</persName>
+          <persName ref="#amp_person_4">Kallman, Chester</persName>
           <placeName><rs type="place" ref="#amp_place_id_5">Kirchstetten</rs></placeName>
         </correspAction>
       </correspDesc>
@@ -152,7 +153,7 @@
               <opener>
                 <seg>
                   <persName>
-                    <lb/><space unit="char" quantity="48"/>Adolf Opel
+                    <lb/><space unit="char" quantity="48"/><rs type="person" ref="#amp_person_87">Adolf Opel</rs>
                   </persName>
                   <placeName>
                     <address>
@@ -168,7 +169,7 @@
                   </date>
                 </dateline>
                 <salute>
-                  <lb/>Dear <rs type="person" ref="#amp_person_1">Wystan</rs>, dear Chester - 
+                  <lb/>Dear <rs type="person" ref="#amp_person_1">Wystan</rs>, dear <rs type="person" ref="#amp_person_4">Chester</rs> - 
                 </salute>
               </opener>
               <p>
@@ -178,10 +179,10 @@
               </p>
               <p>
                 <lb/>On June 12th there will be my birthday party and I wish you
-                <lb/>could both come.
+                <lb/>could <rs type="person" ref="#amp_person_1"><rs type="person" ref="#amp_person_4">both</rs></rs> come.
               </p>
               <p>
-                <lb/>At what time and where is that lecture in Neulengbach going
+                <lb/>At what time and where is that lecture in <rs type="event" ref="#amp_event_id_37">Neulengbach</rs> going
                 <lb/>to be?
               </p>
               <closer>
@@ -189,7 +190,7 @@
                   <lb/><space unit="char" quantity="43"/>yours,
                 </salute>
                 <signed hand="#hand_black_opel">
-                  <lb/><rs type="person" ref="#amp_person_285">Adolf</rs>
+                  <lb/><rs type="person" ref="#amp_person_87">Adolf</rs>
                 </signed>
               </closer>
             </div>
