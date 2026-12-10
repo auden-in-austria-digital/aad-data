@@ -30,9 +30,9 @@
         <edition>
           <title level="a">Typed Letter Signed Adolf Opel to W. H. Auden 1970-06-03</title>
           <interpGrp>
-            <interp>
+            <interp xml:id="ana_171">
               <desc/>
-              <respons resp="#ahechtl #smayer #tfruehwirth" locus="value"/>
+              <respons resp="#smayer #tfruehwirth" locus="value"/>
               <certainty locus="value"/>
             </interp>
           </interpGrp>
@@ -149,7 +149,7 @@
       <div type="transcription" xml:id="transcription_aad_0194" xml:lang="en">
           <div type="letter">
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00578/" ed="1r" type="sheet"/>
-            <div type="letter_message" hand="#type_black_mussi">
+            <div type="letter_message" hand="#type_black_opel">
               <opener>
                 <seg>
                   <persName>
@@ -173,8 +173,8 @@
                 </salute>
               </opener>
               <p>
-                <lb/>sorry to have bumped into you that Sunday afternoon, with
-                <lb/>Orlando. We came by quite spontaneously and I hope you didn't
+                <lb/>sorry to have <rs ana="#ana_171">bumped into you that Sunday afternoon, with
+                <lb/>Orlando</rs>. We came by quite spontaneously and I hope you didn't
                 <lb/>mind the interruption too much. 
               </p>
               <p>
@@ -182,7 +182,7 @@
                 <lb/>could <rs type="person" ref="#amp_person_1"><rs type="person" ref="#amp_person_4">both</rs></rs> come.
               </p>
               <p>
-                <lb/>At what time and where is that lecture in <rs type="event" ref="#amp_event_id_37">Neulengbach</rs> going
+                <lb/>At what time and where is that <rs type="event" ref="#amp_event_id_539">lecture</rs> in <rs type="event" ref="#amp_event_id_37">Neulengbach</rs> going
                 <lb/>to be?
               </p>
               <closer>
