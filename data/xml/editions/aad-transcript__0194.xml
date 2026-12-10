@@ -67,6 +67,7 @@
           <witness n="1">
             <msDesc>
               <msIdentifier>
+                <institution ref="https://d-nb.info/gnd/108876889X">Office of the State Government of Lower Austria</institution>
                 <repository ref="https://d-nb.info/gnd/1059828367">Archives of Contemporary Arts</repository>
                 <collection>Documentation Center for Literature in Lower Austria</collection>
                 <idno>LS-Aud 2.59</idno>
@@ -88,10 +89,11 @@
                   </supportDesc>
                 </objectDesc>
                 <handDesc>
-                  <handNote/>
+                  <handNote xml:id="hand_black_opel" scribeRef="#amp_person_xx" medium="ink-black">Handwriting in black ink by Adolf Opel</handNote>
+                  <handNote xml:id="hand_blue_unident_0194" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
                 </handDesc>
                 <typeDesc>
-                  <typeNote/>
+                  <typeNote xml:id="type_black_opel" scribeRef="#amp_person_xx" medium="type">Typewriting in black ink by Adolf Opel</typeNote>
                 </typeDesc>
               </physDesc>
               <history>
@@ -115,11 +117,22 @@
     </encodingDesc>
     <profileDesc>
       <langUsage>
-        <language ident=""/>
+        <language ident="en"/>
       </langUsage>
+      <correspDesc>
+        <correspAction type="sent">
+          <date notBefore-iso="1970-06-03T00:00:00+01:00"/>
+        </correspAction>
+        <correspAction type="received">
+          <persName ref="#amp_person_1">Auden, W. H.</persName>
+          <placeName><rs type="place" ref="#amp_place_id_5">Kirchstetten</rs></placeName>
+        </correspAction>
+      </correspDesc>
     </profileDesc>
     <revisionDesc status="draft">
-      <change who="#tfruehwirth" when-iso="2026-12-07">TEI/XML template populated with csv2xml.py</change>
+      <change who="#smayer" when-iso="2026-12-07">TEI/XML template populated with csv2xml.py</change>
+      <change who="#smayer" when-iso="2026-12-10">physDesc and profileDesc populated</change>
+      <change who="#smayer" when-iso="2026-12-10">Text transcribed; hands, languages, correspondence container structure, entities marked up</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -132,10 +145,61 @@
   </facsimile>
   <text>
     <body>
-      <div type="transcription" xml:id="transcription_aad_0194" xml:lang="">
-        <div/>
+      <div type="transcription" xml:id="transcription_aad_0194" xml:lang="en">
+          <div type="letter">
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00578/" ed="1r" type="sheet"/>
+            <div type="letter_message" hand="#type_black_mussi">
+              <opener>
+                <seg>
+                  <persName>
+                    <lb/>Adolf Opel
+                  </persName>
+                  <placeName>
+                    <address>
+                      <lb/><rs type="place" ref="#amp_place_id_2">Seidengasse 43
+                      <lb/>1070 Wien</rs>
+                    </address>
+                  </placeName>
+                      <lb/>Tel. 93 88 334
+                </seg>
+                <dateline>  
+                  <date>
+                    <lb/><space unit="char" quantity="40"/>3. 6. 70
+                  </date>
+                </dateline>
+                <salute>
+                  <lb/>Dear <rs type="person" ref="#amp_person_1">Wystan</rs>, dear Chester - 
+                </salute>
+              </opener>
+              <p>
+                <lb/>sorry to have bumped into you that Sunday afternoon, with
+                <lb/>Orlando. We came by quite spontaneously and I hope you didn't
+                <lb/>mind the interruption too much. 
+              </p>
+              <p>
+                <lb/>On June 12th there will be my birthday party and I wish you
+                <lb/>could both come.
+              </p>
+              <p>
+                <lb/>At what time and where is that lecture in Neulengbach going
+                <lb/>to be?
+              </p>
+              <closer>
+                <salute>
+                  <lb/><space unit="char" quantity="35"/>yours,
+                </salute>
+                <signed hand="#hand_black_opel">
+                  <lb/><rs type="person" ref="#amp_person_285">Adolf</rs>
+                </signed>
+              </closer>
+            </div>
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00579/" ed="1v" type="sheet"/>
+            <div>
+              <ab hand="#hand_blue_unident_0194">
+                <lb/>10
+              </ab>
+            </div>
+          </div>
       </div>
     </body>
   </text>
