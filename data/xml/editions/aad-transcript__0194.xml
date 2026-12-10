@@ -152,19 +152,19 @@
               <opener>
                 <seg>
                   <persName>
-                    <lb/>Adolf Opel
+                    <lb/><space unit="char" quantity="48"/>Adolf Opel
                   </persName>
                   <placeName>
                     <address>
-                      <lb/><rs type="place" ref="#amp_place_id_2">Seidengasse 43
-                      <lb/>1070 Wien</rs>
+                      <lb/><space unit="char" quantity="48"/><rs type="place" ref="#amp_place_id_2">Seidengasse 43
+                      <lb/><space unit="char" quantity="48"/>1070 Wien</rs>
                     </address>
                   </placeName>
-                      <lb/>Tel. 93 88 334
+                      <lb/><space unit="char" quantity="48"/>Tel. 93 88 334
                 </seg>
                 <dateline>  
                   <date>
-                    <lb/><space unit="char" quantity="40"/>3. 6. 70
+                    <lb/>3. 6. 70
                   </date>
                 </dateline>
                 <salute>
@@ -186,7 +186,7 @@
               </p>
               <closer>
                 <salute>
-                  <lb/><space unit="char" quantity="35"/>yours,
+                  <lb/><space unit="char" quantity="43"/>yours,
                 </salute>
                 <signed hand="#hand_black_opel">
                   <lb/><rs type="person" ref="#amp_person_285">Adolf</rs>
