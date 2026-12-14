@@ -177,7 +177,7 @@
                 <lb/><space unit="char" quantity="12"/>for you to come to see me on Thursday.
                 <lb/><space unit="char" quantity="12"/>After having spoken once again to <rs type="person" ref="#amp_person_850">Dr. VRANITZKY</rs>
                 <lb/><space unit="char" quantity="12"/>of the <rs type="org" ref="#amp_organization_161">Federal Ministry of Finance</rs> I should
-                <lb/><space unit="char" quantity="12"/>simply ask that you instruct your <foreign xml:lang="de">Rechtsanwalt</foreign>
+                <lb/><space unit="char" quantity="12"/>simply ask that you instruct your <rs type="person" ref="#amp_person_241"><foreign xml:lang="de">Rechtsanwalt</foreign></rs>
                 <lb/><space unit="char" quantity="12"/>to contact Dr. VRANITZKY (<rs type="place" ref="#amp_place_id_818">1o1o Wien, Himmel-
                 <lb/><space unit="char" quantity="12"/>pfortgasse 8</rs>, Tel.: 52 35 11) immediately after
                 <lb/><space unit="char" quantity="12"/>receiving word from the <rs type="org" ref="#amp_organization_158"><foreign xml:lang="de">Finanzlandesdirektion</foreign></rs>.
