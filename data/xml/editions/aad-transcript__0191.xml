@@ -125,7 +125,7 @@
           <date notBefore-iso="1973-08-02T00:00:00+01:00"/>
         </correspAction>
         <correspAction type="transmitted">
-          <persName ref="#amp_person_1">Auden, W. H.</persName>
+          <orgName ref="#amp_organization_6">Christ Church</orgName>
           <placeName><rs type="place" ref="#amp_place_id_46">Oxford</rs></placeName>
         </correspAction>
         <correspAction type="received">
@@ -174,7 +174,7 @@
                 </seg>
                 <dateline>  
                   <date>
-                    <lb/><space unit="char" quantity="33"/>2nd August, l973.
+                    <lb/><space unit="char" quantity="58"/>2nd August, l973.
                   </date>
                 </dateline>
                 <seg>
