@@ -173,8 +173,8 @@
                 </salute>
               </opener>
               <p>
-                <lb/>sorry to have <rs ana="#ana_171">bumped into you that Sunday afternoon, with
-                <lb/>Orlando</rs>. We came by quite spontaneously and I hope you didn't
+                <lb/>sorry to have <rs ana="#ana_171">bumped into you that <rs type="event" ref="#amp_event_id_540">Sunday afternoon, with
+                <lb/>Orlando</rs></rs>. We came by quite spontaneously and I hope you didn't
                 <lb/>mind the interruption too much. 
               </p>
               <p>

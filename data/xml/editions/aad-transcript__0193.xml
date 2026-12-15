@@ -161,6 +161,32 @@
                   <orgName>
                     <lb/><rs type="org" ref="#amp_organization_479">ASPEN INSTITUTE FOR HUMANISTIC STUDIES</rs>
                   </orgName>
+                    <lb/>Founded by Walter P. Paepcke 1949
+                </seg>
+                <seg hand="#print_aspen_institute">
+                    <lb/>P. O. Box 219
+                  <placeName>
+                    <lb/>Aspen, Colorade 81611
+                  </placeName>
+                  <lb/>Area Code 303 - 925-7010
+                </seg>
+                <dateline>
+                  <date>
+                    <lb/>20 July l970
+                  </date>
+                </dateline>
+                <seg>
+                  <persName>
+                    <lb/><rs type="person" ref="#amp_person_1">Mr. W. H. Auden</rs>
+                  </persName>
+                  <placeName>
+                    <address>
+                      <lb/><rs type="place" ref="#amp_place_id_29">3062 St. Pölten
+                      <lb/>Hinterholz 6
+                      <lb/>New York 1ooo3</hi></rs>
+                    </address>
+                  </placeName>
+                </seg>
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00577/" ed="1v" type="sheet"/>
       </div>
     </body>
