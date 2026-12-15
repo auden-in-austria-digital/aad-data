@@ -180,14 +180,71 @@
                     <lb/><rs type="person" ref="#amp_person_1">Mr. W. H. Auden</rs>
                   </persName>
                   <placeName>
-                    <address>
-                      <lb/><rs type="place" ref="#amp_place_id_29">3062 St. Pölten
-                      <lb/>Hinterholz 6
-                      <lb/>New York 1ooo3</hi></rs>
-                    </address>
+                     <lb/><rs type="place" ref="#amp_place_id_29">3062 St. Pölten</rs>
+                     <lb/>Hinterholz 6
+                     <lb/>N. Ö., Austria
                   </placeName>
                 </seg>
+                <salute hand="#hand_blue_nabokov">
+                  <lb/>Dear <rs type="person" ref="#amp_person_1">Wystan</rs>,
+                </salute>
+              </opener>
+              <p>
+                <lb/>Thank you. Just received your sweet letter of July l5th.
+                <lb/>Alas, work goes slower than I thought it would. I outlined
+                <lb/>the first act and thought I would finish it by the end of 
+                <lb/>July,but so far, only the prologue is done. I am having a 
+                <lb/>copy made and sent to you, to Henneberg and Sellner.
+                <lb/>Before I leave Aspen, I hope to reach the middle of the
+                <lb/>second act (if God wills!).
+              </p>
+              <p>
+                <lb/>So far, everything is working out perfectly. Indeed, I
+                <lb/>am enjoying every bit of your's and Chester's libretto
+                <lb/>and I only hope you will like the music in the prologue.
+                <lb/>I did only one little cut (on page 3 -- Boyet (aside)*which
+                <lb/>did not fit the mood of the music) but if you insist, I will
+                <lb/>put it in.
+              </p>
+              <p>
+                <lb/>There is little hope of getting a recording with singers
+                <lb/>done here. All the kids are busy working on Cosi fan Tutte.
+              </p>
+              <closer>
+                <salute>
+                  <lb/>Much love to you and Chester.
+                </salute >
+                <salute>
+                  <lb/>Yours as ever,
+                </salute >
+                <signed hand="#hand_blue_nabokov">
+                  <lb/><rs type="person" ref="#amp_person_758">Nicolas .</rs>
+                </signed>
+                <signed>
+                  <lb/>Nicolas Nabokov
+                </signed>
+              </closer>
+              <postscript>
+                <ab>
+                  <lb/>NN:lg
+                  <lb/>enc.
+                </ab>
+                <ab hand="#hand_blue_nabokov">
+                  <lb/>P.S. Re-wrote T<unclear>h</unclear>e end of The
+                  <lb/>prologue and
+                  <lb/>re-introduced The 2
+                  <lb/>Boyet lines (aside)
+                  <lb/>l<unclear>u</unclear>v. N
+                </ab>
+              </postscript>
+            </div>
         <pb facs="https://iiif.acdh.oeaw.ac.at/aad/aad_00577/" ed="1v" type="sheet"/>
+            <div>
+              <ab hand="#hand_blue_unident_0193">
+                <lb/>2
+              </ab>
+            </div>
+          </div>
       </div>
     </body>
   </text>
