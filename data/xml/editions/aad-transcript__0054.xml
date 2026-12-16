@@ -230,7 +230,7 @@
               <lb/><space quantity="11" unit="char"/>Die <del rend="overtyped" hand="#type_black_auden">einziste</del> einzigste gute Na<unclear><subst><del rend="overtyped" hand="#type_black_auden"><subst><del rend="overtyped" hand="#type_black_auden">h</del><add place="superimposed" hand="#type_black_auden">c</add></subst></del><add place="superimposed" hand="#type_black_auden">c</add></subst></unclear>htricht:
               <seg>
                 <lb/><space quantity="11" unit="char"/>" Der Wagen des s<add place="above" hand="#hand_blue_auden">c</add>huldtrage<subst><del rend="overtyped" hand="#type_black_auden">gen</del><add place="superimposed" hand="#type_black_auden">nde</add></subst>n Lenkers war versichert,so dass die
-                <lb/><space quantity="13" unit="char"/>Versicherungs-Gesellschaft <space quantity="1" unit="char"/>f<g ref="#uml_u_lc_tt">ü</g>r den Schaden aufzukommen haben wird."
+                <lb/><space quantity="13" unit="char"/><rs type="org" ref="#amp_organization_102">Versicherungs-Gesellschaft</rs> <space quantity="1" unit="char"/>f<g ref="#uml_u_lc_tt">ü</g>r den Schaden aufzukommen haben wird."
               </seg>
             </p>
             <p>
@@ -242,7 +242,7 @@
               <lb/><space quantity="13" unit="char"/>neuen Advokat,ein <rs type="person" ref="#amp_person_235">Dr Mikesch</rs>.
             </p>
             <p>
-              <lb/><space quantity="13" unit="char"/>Ich schriebe mein Ver<subst><del rend="overtyped" hand="#type_black_auden">i</del><add place="superimposed" hand="#type_black_auden">s</add></subst>icherungsgesellschaft so fort.
+              <lb/><space quantity="13" unit="char"/>Ich schriebe mein <rs type="org" ref="#amp_organization_102">Ver<subst><del rend="overtyped" hand="#type_black_auden">i</del><add place="superimposed" hand="#type_black_auden">s</add></subst>icherungsgesellschaft</rs> so fort.
             </p>
             <closer>
               <salute>
