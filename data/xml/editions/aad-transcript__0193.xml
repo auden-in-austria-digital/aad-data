@@ -89,11 +89,11 @@
                   </supportDesc>
                 </objectDesc>
                 <handDesc>
-                  <handNote xml:id="hand_blue_nabokov" scribeRef="#amp_person_xx" medium="ink-blue">Handwriting in blue ink by Nicolas Nabokov</handNote>
+                  <handNote xml:id="hand_blue_nabokov" scribeRef="#amp_person_207" medium="ink-blue">Handwriting in blue ink by Nicolas Nabokov</handNote>
                   <handNote xml:id="hand_blue_unident_0193" medium="ink-blue">Handwriting in blue ink by unidentified writer</handNote>
                 </handDesc>
                 <typeDesc>
-                  <typeNote xml:id="type_black_nabokov" scribeRef="#amp_person_xx" medium="type">Typewriting in black ink by Nicolas Nabokov</typeNote>
+                  <typeNote xml:id="type_black_nabokov" scribeRef="#amp_person_207" medium="type">Typewriting in black ink by Nicolas Nabokov</typeNote>
                   <typeNote xml:id="print_aspen_institute" scribeRef="#amp_organization_xx" medium="print">Preprinted writing authored by Aspen Institute</typeNote>
                 </typeDesc>
               </physDesc>
@@ -162,7 +162,7 @@
               <opener>
                 <seg hand="#hand_blue_nabokov">
                   <persName>
-                    <lb/>Nicolas Nabokov
+                   <lb/><rs type="person" ref="#amp_person_207">Nicolas Nabokov</rs>
                   </persName>
                 </seg>
                 <seg hand="#print_aspen_institute">
@@ -208,7 +208,7 @@
               </p>
               <p>
                 <lb/>So far, everything is working out perfectly. Indeed, I
-                <lb/>am enjoying every bit of your's and Chester's libretto
+                <lb/>am enjoying every bit of your's and <rs type="person" ref="#amp_person_4">Chester</rs>'s <rs type="lit_work" ref="#lit_work_id_20">libretto</rs>
                 <lb/>and I only hope you will like the music in the prologue.
                 <lb/>I did only one little cut (on page 3 -- Boyet (aside)<add hand="#hand_blue_nabokov" place="inline">*</add>which
                 <lb/>did not fit the mood of the music) but if you insist, I will
@@ -220,16 +220,16 @@
               </p>
               <closer>
                 <salute>
-                  <lb/>Much love to you and Chester.
+                  <lb/>Much love to <rs type="person" ref="#amp_person_1">you</rs> and <rs type="person" ref="#amp_person_4">Chester</rs>.
                 </salute >
                 <salute>
                   <lb/>Yours as ever,
                 </salute >
                 <signed hand="#hand_blue_nabokov">
-                  <lb/><rs type="person" ref="#amp_person_758">Nicolas <unclear>.</unclear></rs>
+                  <lb/><rs type="person" ref="#amp_person_207">Nicolas <unclear>.</unclear></rs>
                 </signed>
                 <signed>
-                  <lb/>Nicolas Nabokov
+                  <lb/><rs type="person" ref="#amp_person_207">Nicolas Nabokov</rs>
                 </signed>
               </closer>
               <postscript>
@@ -242,7 +242,7 @@
                   <lb/>prologue and
                   <lb/>re-introduced The 2
                   <lb/>Boyet lines (aside)
-                  <lb/><unclear>lu</unclear>v. N
+                  <lb/><unclear>lu</unclear>v. <rs type="person" ref="#amp_person_207">N</rs>
                 </ab>
               </postscript>
             </div>
