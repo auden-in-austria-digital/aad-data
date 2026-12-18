@@ -188,8 +188,8 @@
                     <lb/><rs type="person" ref="#amp_person_1">Mr. W. H. Auden</rs>
                   </persName>
                   <placeName>
-                    <lb/><rs type="place" ref="#amp_place_id_29">3062 St. P<g ref="#uml_o_lc_ht">ö</g>lten</rs>
-                    <lb/>Hinterholz 6
+                    <lb/>3062 <rs type="place" ref="#amp_place_id_29">St. P<g ref="#uml_o_lc_ht">ö</g>lten</rs>
+                    <lb/><rs type="place" ref="#amp_place_id_29">Hinterholz 6</rs>
                     <lb/><rs type="place" ref="#amp_place_id_6"><foreign xml:lang="de">N<unclear>.</unclear> <g ref="#uml_o_uc_ht">Ö</g>.</foreign></rs>, Austria
                   </placeName>
                 </seg>
