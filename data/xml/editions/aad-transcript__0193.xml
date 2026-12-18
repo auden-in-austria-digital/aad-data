@@ -94,7 +94,7 @@
                 </handDesc>
                 <typeDesc>
                   <typeNote xml:id="type_black_nabokov" scribeRef="#amp_person_207" medium="type">Typewriting in black ink by Nicolas Nabokov</typeNote>
-                  <typeNote xml:id="print_aspen_institute" scribeRef="#amp_organization_xx" medium="print">Preprinted writing authored by Aspen Institute</typeNote>
+                  <typeNote xml:id="print_aspen_institute" scribeRef="#amp_organization_563" medium="print">Preprinted writing authored by Aspen Institute</typeNote>
                 </typeDesc>
               </physDesc>
               <history>
@@ -167,14 +167,14 @@
                 </seg>
                 <seg hand="#print_aspen_institute">
                   <orgName>
-                    <lb/><rs type="org" ref="#amp_organization_479">ASPEN INSTITUTE FOR HUMANISTIC STUDIES</rs>
+                    <lb/><rs type="org" ref="#amp_organization_563">ASPEN INSTITUTE FOR HUMANISTIC STUDIES</rs>
                   </orgName>
-                    <lb/>Founded by Walter P. Paepcke 1949
+                  <lb/>Founded by <rs type="person" ref="#amp_person_883">Walter P. Paepcke</rs> 1949
                 </seg>
                 <seg hand="#print_aspen_institute">
                     <lb/>P. O. Box 219
                   <placeName>
-                    <lb/>Aspen, Colorado 81611
+                    <lb/><rs type="place" ref="#amp_place_id_854">Aspen</rs>, Colorado 81611
                   </placeName>
                     <lb/>Area Code 303 - 925-7010
                 </seg>
@@ -188,9 +188,9 @@
                     <lb/><rs type="person" ref="#amp_person_1">Mr. W. H. Auden</rs>
                   </persName>
                   <placeName>
-                    <lb/>3062 <rs type="place" ref="#amp_place_id_29">St. P<g ref="#uml_o_lc_ht">ö</g>lten</rs>
-                    <lb/><rs type="place" ref="#amp_place_id_29">Hinterholz 6</rs>
-                    <lb/><rs type="place" ref="#amp_place_id_6"><foreign xml:lang="de">N<unclear>.</unclear> <g ref="#uml_o_uc_ht">Ö</g>.</foreign></rs>, Austria
+                    <lb/>3062 <rs type="place" ref="#amp_place_id_9">St. P<g ref="#uml_o_lc_ht">ö</g>lten</rs>
+                    <lb/><rs type="place" ref="#amp_place_id_2">Hinterholz 6</rs>
+                    <lb/><rs type="place" ref="#amp_place_id_6"><foreign xml:lang="de">N<unclear>.</unclear> <g ref="#uml_o_uc_ht">Ö</g>.</foreign></rs>, <rs type="place" ref="#amp_place_id_10">Austria</rs>
                   </placeName>
                 </seg>
                 <salute hand="#hand_blue_nabokov">
@@ -200,10 +200,10 @@
               <p>
                 <lb/>Thank you. Just received your sweet letter of July l5th.
                 <lb/>Alas, work goes slower than I thought it would. I outlined
-                <lb/>the first act and thought I would finish it by the end of 
+                <lb/>the <rs type="lit_work" ref="#lit_work_id_19">first act</rs> and thought I would finish it by the end of 
                 <lb/>July,<subst><del rend="erased" hand="#type_black_nabokov"><gap reason="illegible" unit="char" quantity="1"></gap>b<gap reason="illegible" unit="char" quantity="1"></gap></del><add place="superimposed" hand="#type_black_nabokov">but</add></subst> so far, only the prologue is done. I am having a 
-                <lb/>copy made and sent to you, to Henneberg and Sellner.
-                <lb/>Before I leave Aspen, I hope to reach the middle of the
+                <lb/>copy made and sent to you, to <rs type="person" ref="#amp_person_884">Henneberg</rs> and <rs type="person" ref="#amp_person_885">Sellner</rs>.
+                <lb/>Before I leave <rs type="place" ref="#amp_place_id_854">Aspen</rs>, I hope to reach the middle of the
                 <lb/>second act (if God wills!).
               </p>
               <p>
@@ -216,7 +216,7 @@
               </p>
               <p>
                 <lb/>There is little hope of getting a recording with singers
-                <lb/>done here.<space unit="char" quantity="2"/>All the kids are busy working on <hi rend="underline" hand="#type_black_nabokov">Cosi fan Tutte</hi>.
+                <lb/>done <rs type="place" ref="#amp_place_id_854">here</rs>.<space unit="char" quantity="2"/>All the kids are busy working on <rs type="lit_work" ref="#lit_work_id_615"><hi rend="underline" hand="#type_black_nabokov">Cosi fan Tutte</hi></rs>.
               </p>
               <closer>
                 <salute>
