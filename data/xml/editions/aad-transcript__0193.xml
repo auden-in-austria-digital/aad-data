@@ -112,6 +112,14 @@
       <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
     </xenoData>
     <encodingDesc>
+      <charDecl>
+        <glyph xml:id="uml_o_uc_ht">
+          <desc>upper-case German Ö rendered by superimposing handwritten trema symbol (&#x308;) on typed upper-case O</desc>
+        </glyph>
+        <glyph xml:id="uml_o_lc_ht">
+          <desc>lower-case German ö rendered by superimposing handwritten trema symbol (&#x308;) on typed lower-case o</desc>
+        </glyph>
+      </charDecl>
       <listPrefixDef>
         <prefixDef ident="acdh" matchPattern="(.+)" replacementPattern="https://id.acdh.oeaw.ac.at/auden-in-austria-digital/$1"/>
       </listPrefixDef>
@@ -166,9 +174,9 @@
                 <seg hand="#print_aspen_institute">
                     <lb/>P. O. Box 219
                   <placeName>
-                    <lb/>Aspen, Colorade 81611
+                    <lb/>Aspen, Colorado 81611
                   </placeName>
-                  <lb/>Area Code 303 - 925-7010
+                    <lb/>Area Code 303 - 925-7010
                 </seg>
                 <dateline>
                   <date>
@@ -180,9 +188,9 @@
                     <lb/><rs type="person" ref="#amp_person_1">Mr. W. H. Auden</rs>
                   </persName>
                   <placeName>
-                     <lb/><rs type="place" ref="#amp_place_id_29">3062 St. Pölten</rs>
-                     <lb/>Hinterholz 6
-                     <lb/>N. Ö., Austria
+                    <lb/><rs type="place" ref="#amp_place_id_29">3062 St. P<g ref="#uml_o_lc_ht">ö</g>lten</rs>
+                    <lb/>Hinterholz 6
+                    <lb/><rs type="place" ref="#amp_place_id_6"><foreign xml:lang="de">N<unclear>.</unclear> <g ref="#uml_o_uc_ht">Ö</g>.</foreign></rs>, Austria
                   </placeName>
                 </seg>
                 <salute hand="#hand_blue_nabokov">
@@ -193,7 +201,7 @@
                 <lb/>Thank you. Just received your sweet letter of July l5th.
                 <lb/>Alas, work goes slower than I thought it would. I outlined
                 <lb/>the first act and thought I would finish it by the end of 
-                <lb/>July,but so far, only the prologue is done. I am having a 
+                <lb/>July,<subst><del rend="erased" hand="#type_black_nabokov"><gap reason="illegible" unit="char" quantity="1"></gap>b<gap reason="illegible" unit="char" quantity="1"></gap></del><add place="superimposed" hand="#type_black_nabokov">but</add></subst> so far, only the prologue is done. I am having a 
                 <lb/>copy made and sent to you, to Henneberg and Sellner.
                 <lb/>Before I leave Aspen, I hope to reach the middle of the
                 <lb/>second act (if God wills!).
@@ -202,13 +210,13 @@
                 <lb/>So far, everything is working out perfectly. Indeed, I
                 <lb/>am enjoying every bit of your's and Chester's libretto
                 <lb/>and I only hope you will like the music in the prologue.
-                <lb/>I did only one little cut (on page 3 -- Boyet (aside)*which
+                <lb/>I did only one little cut (on page 3 -- Boyet (aside)<add hand="#hand_blue_nabokov" place="inline">*</add>which
                 <lb/>did not fit the mood of the music) but if you insist, I will
                 <lb/>put it in.
               </p>
               <p>
                 <lb/>There is little hope of getting a recording with singers
-                <lb/>done here. All the kids are busy working on Cosi fan Tutte.
+                <lb/>done here.<space unit="char" quantity="2"/>All the kids are busy working on <hi rend="underline" hand="#type_black_nabokov">Cosi fan Tutte</hi>.
               </p>
               <closer>
                 <salute>
@@ -218,7 +226,7 @@
                   <lb/>Yours as ever,
                 </salute >
                 <signed hand="#hand_blue_nabokov">
-                  <lb/><rs type="person" ref="#amp_person_758">Nicolas .</rs>
+                  <lb/><rs type="person" ref="#amp_person_758">Nicolas <unclear>.</unclear></rs>
                 </signed>
                 <signed>
                   <lb/>Nicolas Nabokov
@@ -234,7 +242,7 @@
                   <lb/>prologue and
                   <lb/>re-introduced The 2
                   <lb/>Boyet lines (aside)
-                  <lb/>l<unclear>u</unclear>v. N
+                  <lb/><unclear>lu</unclear>v. N
                 </ab>
               </postscript>
             </div>
